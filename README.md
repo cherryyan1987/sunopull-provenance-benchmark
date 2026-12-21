@@ -3,7 +3,9 @@
 Reproducible code, empirical measurements, and technical whitepaper for:
 
 > **Cryptographic Co-Creation Provenance and Spectral Artifact Benchmarks for Hybrid Human–AI Music (2026)**  
-> **Author:** SunoPull Research (`https://sunopull.com` · `support@sunopull.com`)
+> **Author:** SunoPull Research (`https://sunopull.com` · `support@sunopull.com`)  
+> **Zenodo DOI (v1.0.0):** [`10.5281/zenodo.25472052`](https://doi.org/10.5281/zenodo.25472052) ([Zenodo Record](https://zenodo.org/records/25472052)) · **Concept DOI (All Versions):** [`10.5281/zenodo.25472051`](https://doi.org/10.5281/zenodo.25472051)  
+> **Hugging Face Dataset:** [`cherryyan/sunopull-provenance-benchmark`](https://huggingface.co/datasets/cherryyan/sunopull-provenance-benchmark)
 
 ---
 
@@ -71,8 +73,9 @@ ots upgrade timestamp.ots && ots verify timestamp.ots -f "master.wav"
   year        = {2026},
   month       = dec,
   institution = {SunoPull Research},
-  url         = {https://sunopull.com},
-  note        = {Reproducible technical whitepaper and acoustic benchmark dataset}
+  doi         = {10.5281/zenodo.25472052},
+  url         = {https://doi.org/10.5281/zenodo.25472052},
+  note        = {Reproducible technical whitepaper and acoustic benchmark dataset (https://sunopull.com)}
 }
 ```
 
