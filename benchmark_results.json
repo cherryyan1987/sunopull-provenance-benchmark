@@ -1,0 +1,3058 @@
+{
+  "benchmark_metadata": {
+    "title": "SunoPull Research Acoustic, Loudness, and Cryptographic Provenance Benchmark (2026)",
+    "author": "SunoPull Research",
+    "website": "https://sunopull.com",
+    "contact": "support@sunopull.com",
+    "generated_at_utc": "2026-12-21T04:22:57Z",
+    "python_version": "3.15.2",
+    "ffmpeg_version": "ffmpeg version 8.1.1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "analysis_sample_rate_hz": 48000,
+    "fft_size": 2048,
+    "fft_bin_resolution_hz": 23.4375,
+    "total_samples_measured": 52,
+    "total_duration_sec": 1374.41,
+    "runtime_seconds": 39.19
+  },
+  "full_mix_summary": {
+    "full_mix_count": 27,
+    "true_peak_exceeds_minus_1_dbtp_count": 8,
+    "true_peak_exceeds_minus_1_dbtp_pct": 29.6,
+    "true_peak_exceeds_0_dbtp_count": 1,
+    "true_peak_exceeds_0_dbtp_pct": 3.7,
+    "spotify_loudness_too_loud_count": 0,
+    "spotify_loudness_too_quiet_count": 6,
+    "spotify_overall_optimal_count": 11,
+    "spotify_overall_optimal_pct": 40.7,
+    "integrated_lufs": {
+      "mean": -15.54,
+      "median": -14.7,
+      "min": -25.4,
+      "max": -13.1
+    },
+    "true_peak_dbtp": {
+      "mean": -2.76,
+      "median": -2.0,
+      "min": -11.8,
+      "max": 0.1
+    },
+    "crest_factor_db": {
+      "mean": 15.17,
+      "median": 14.45,
+      "min": 12.22,
+      "max": 20.36
+    },
+    "harsh_3_5_9khz_pct": {
+      "mean": 1.74,
+      "median": 1.87,
+      "min": 0.03,
+      "max": 6.38
+    },
+    "shimmer_6_12khz_pct": {
+      "mean": 0.96,
+      "median": 1.06,
+      "min": 0.0,
+      "max": 2.99
+    },
+    "air_12_20khz_pct": {
+      "mean": 0.29,
+      "median": 0.1,
+      "min": 0.0,
+      "max": 3.83
+    },
+    "stereo_width_hp250": {
+      "mean": 0.4189,
+      "median": 0.2703,
+      "min": 0.0019,
+      "max": 0.9481
+    },
+    "stereo_correlation": {
+      "mean": 0.7223,
+      "median": 0.8486,
+      "min": 0.1304,
+      "max": 1.0
+    }
+  },
+  "pairwise_comparisons": [
+    {
+      "pair_id": "P1_Vocal_Overdub_Acoustic",
+      "before_file": "record-vocals-cases/acoustic-ai-original.mp3",
+      "after_file": "record-vocals-cases/acoustic-human-mix.mp3",
+      "before_sha256_prefix": "038d63da697f0476",
+      "after_sha256_prefix": "c8991b9e1d694bef",
+      "before": {
+        "integrated_lufs": -13.8,
+        "true_peak_dbtp": -2.5,
+        "lra_lu": 3.6,
+        "crest_factor_db": 13.96,
+        "stereo_correlation": 0.9582,
+        "stereo_width_hp250": 0.1126,
+        "harsh_3_5_9khz_pct": 2.81,
+        "shimmer_6_12khz_pct": 2.01,
+        "air_12_20khz_pct": 0.22,
+        "spectral_centroid_hz": 752.1
+      },
+      "after": {
+        "integrated_lufs": -13.5,
+        "true_peak_dbtp": -2.5,
+        "lra_lu": 2.9,
+        "crest_factor_db": 14.0,
+        "stereo_correlation": 0.9749,
+        "stereo_width_hp250": 0.0904,
+        "harsh_3_5_9khz_pct": 3.86,
+        "shimmer_6_12khz_pct": 1.35,
+        "air_12_20khz_pct": 0.01,
+        "spectral_centroid_hz": 556.2
+      },
+      "delta": {
+        "integrated_lufs": 0.3,
+        "true_peak_dbtp": 0.0,
+        "lra_lu": -0.7,
+        "crest_factor_db": 0.04,
+        "stereo_correlation": 0.0167,
+        "stereo_width_hp250": -0.0222,
+        "harsh_3_5_9khz_pct": 1.05,
+        "shimmer_6_12khz_pct": -0.66,
+        "air_12_20khz_pct": -0.21,
+        "spectral_centroid_hz": -195.9
+      }
+    },
+    {
+      "pair_id": "P2_RVC_Vocal_Replace_CityPop",
+      "before_file": "vocal-replacer-cases/case1-target.mp3",
+      "after_file": "vocal-replacer-cases/case1-covered.mp3",
+      "before_sha256_prefix": "cc8935f210a485d2",
+      "after_sha256_prefix": "1a94325d6b46b5c8",
+      "before": {
+        "integrated_lufs": -14.9,
+        "true_peak_dbtp": -3.0,
+        "lra_lu": 1.9,
+        "crest_factor_db": 14.37,
+        "stereo_correlation": 0.8217,
+        "stereo_width_hp250": 0.4012,
+        "harsh_3_5_9khz_pct": 1.8,
+        "shimmer_6_12khz_pct": 2.67,
+        "air_12_20khz_pct": 0.65,
+        "spectral_centroid_hz": 770.5
+      },
+      "after": {
+        "integrated_lufs": -15.7,
+        "true_peak_dbtp": -4.8,
+        "lra_lu": 1.8,
+        "crest_factor_db": 13.01,
+        "stereo_correlation": 0.9371,
+        "stereo_width_hp250": 0.1842,
+        "harsh_3_5_9khz_pct": 1.87,
+        "shimmer_6_12khz_pct": 1.43,
+        "air_12_20khz_pct": 0.1,
+        "spectral_centroid_hz": 689.0
+      },
+      "delta": {
+        "integrated_lufs": -0.8,
+        "true_peak_dbtp": -1.8,
+        "lra_lu": -0.1,
+        "crest_factor_db": -1.36,
+        "stereo_correlation": 0.1154,
+        "stereo_width_hp250": -0.217,
+        "harsh_3_5_9khz_pct": 0.07,
+        "shimmer_6_12khz_pct": -1.24,
+        "air_12_20khz_pct": -0.55,
+        "spectral_centroid_hz": -81.5
+      }
+    },
+    {
+      "pair_id": "P3_RVC_Vocal_Replace_Acoustic",
+      "before_file": "vocal-replacer-cases/case2-target.mp3",
+      "after_file": "vocal-replacer-cases/case2-covered.mp3",
+      "before_sha256_prefix": "ad1ea6a2c6832522",
+      "after_sha256_prefix": "198dc3ea90206cf2",
+      "before": {
+        "integrated_lufs": -13.5,
+        "true_peak_dbtp": -0.6,
+        "lra_lu": 6.7,
+        "crest_factor_db": 15.8,
+        "stereo_correlation": 0.8792,
+        "stereo_width_hp250": 0.2596,
+        "harsh_3_5_9khz_pct": 2.05,
+        "shimmer_6_12khz_pct": 1.33,
+        "air_12_20khz_pct": 0.13,
+        "spectral_centroid_hz": 635.0
+      },
+      "after": {
+        "integrated_lufs": -17.9,
+        "true_peak_dbtp": -6.6,
+        "lra_lu": 3.7,
+        "crest_factor_db": 14.04,
+        "stereo_correlation": 0.9329,
+        "stereo_width_hp250": 0.2096,
+        "harsh_3_5_9khz_pct": 2.91,
+        "shimmer_6_12khz_pct": 1.24,
+        "air_12_20khz_pct": 0.0,
+        "spectral_centroid_hz": 509.0
+      },
+      "delta": {
+        "integrated_lufs": -4.4,
+        "true_peak_dbtp": -6.0,
+        "lra_lu": -3.0,
+        "crest_factor_db": -1.76,
+        "stereo_correlation": 0.0537,
+        "stereo_width_hp250": -0.05,
+        "harsh_3_5_9khz_pct": 0.86,
+        "shimmer_6_12khz_pct": -0.09,
+        "air_12_20khz_pct": -0.13,
+        "spectral_centroid_hz": -126.0
+      }
+    },
+    {
+      "pair_id": "P4_RVC_Vocal_Replace_Rock",
+      "before_file": "vocal-replacer-cases/case3-target.mp3",
+      "after_file": "vocal-replacer-cases/case3-covered.mp3",
+      "before_sha256_prefix": "201ca0eaa3ded1a3",
+      "after_sha256_prefix": "edc8322b39796031",
+      "before": {
+        "integrated_lufs": -15.0,
+        "true_peak_dbtp": -4.4,
+        "lra_lu": 2.0,
+        "crest_factor_db": 12.66,
+        "stereo_correlation": 0.7563,
+        "stereo_width_hp250": 0.3754,
+        "harsh_3_5_9khz_pct": 4.06,
+        "shimmer_6_12khz_pct": 1.55,
+        "air_12_20khz_pct": 0.45,
+        "spectral_centroid_hz": 714.0
+      },
+      "after": {
+        "integrated_lufs": -16.1,
+        "true_peak_dbtp": -5.3,
+        "lra_lu": 1.7,
+        "crest_factor_db": 13.12,
+        "stereo_correlation": 0.8486,
+        "stereo_width_hp250": 0.2201,
+        "harsh_3_5_9khz_pct": 2.07,
+        "shimmer_6_12khz_pct": 1.06,
+        "air_12_20khz_pct": 0.1,
+        "spectral_centroid_hz": 594.5
+      },
+      "delta": {
+        "integrated_lufs": -1.1,
+        "true_peak_dbtp": -0.9,
+        "lra_lu": -0.3,
+        "crest_factor_db": 0.46,
+        "stereo_correlation": 0.0923,
+        "stereo_width_hp250": -0.1553,
+        "harsh_3_5_9khz_pct": -1.99,
+        "shimmer_6_12khz_pct": -0.49,
+        "air_12_20khz_pct": -0.35,
+        "spectral_centroid_hz": -119.5
+      }
+    },
+    {
+      "pair_id": "P5_MIDI_ReSynthesis_AcousticRemix",
+      "before_file": "cases/acoustic-remix/original.mp3",
+      "after_file": "cases/acoustic-remix/midi/midi_preview.mp3",
+      "before_sha256_prefix": "819b9b86e9d6a7b4",
+      "after_sha256_prefix": "e6a3876697553a04",
+      "before": {
+        "integrated_lufs": -13.3,
+        "true_peak_dbtp": -1.8,
+        "lra_lu": 4.7,
+        "crest_factor_db": 14.43,
+        "stereo_correlation": 0.8987,
+        "stereo_width_hp250": 0.2334,
+        "harsh_3_5_9khz_pct": 2.16,
+        "shimmer_6_12khz_pct": 1.53,
+        "air_12_20khz_pct": 0.16,
+        "spectral_centroid_hz": 659.7
+      },
+      "after": {
+        "integrated_lufs": -14.4,
+        "true_peak_dbtp": -1.8,
+        "lra_lu": 7.7,
+        "crest_factor_db": 16.41,
+        "stereo_correlation": 1.0,
+        "stereo_width_hp250": 0.0,
+        "harsh_3_5_9khz_pct": 0.37,
+        "shimmer_6_12khz_pct": 0.06,
+        "air_12_20khz_pct": 0.0,
+        "spectral_centroid_hz": 710.1
+      },
+      "delta": {
+        "integrated_lufs": -1.1,
+        "true_peak_dbtp": 0.0,
+        "lra_lu": 3.0,
+        "crest_factor_db": 1.98,
+        "stereo_correlation": 0.1013,
+        "stereo_width_hp250": -0.2334,
+        "harsh_3_5_9khz_pct": -1.79,
+        "shimmer_6_12khz_pct": -1.47,
+        "air_12_20khz_pct": -0.16,
+        "spectral_centroid_hz": 50.4
+      }
+    },
+    {
+      "pair_id": "P6_MIDI_ReSynthesis_Groove",
+      "before_file": "midi/original.mp3",
+      "after_file": "midi/midi_preview.mp3",
+      "before_sha256_prefix": "f66a04da46560d58",
+      "after_sha256_prefix": "3cb97c2d783b8d37",
+      "before": {
+        "integrated_lufs": -14.2,
+        "true_peak_dbtp": -2.0,
+        "lra_lu": 1.1,
+        "crest_factor_db": 14.45,
+        "stereo_correlation": 1.0,
+        "stereo_width_hp250": 0.0019,
+        "harsh_3_5_9khz_pct": 0.04,
+        "shimmer_6_12khz_pct": 0.01,
+        "air_12_20khz_pct": 0.0,
+        "spectral_centroid_hz": 435.0
+      },
+      "after": {
+        "integrated_lufs": -14.2,
+        "true_peak_dbtp": -2.2,
+        "lra_lu": 0.8,
+        "crest_factor_db": 13.92,
+        "stereo_correlation": 0.9835,
+        "stereo_width_hp250": 0.0867,
+        "harsh_3_5_9khz_pct": 0.21,
+        "shimmer_6_12khz_pct": 0.03,
+        "air_12_20khz_pct": 0.0,
+        "spectral_centroid_hz": 458.8
+      },
+      "delta": {
+        "integrated_lufs": 0.0,
+        "true_peak_dbtp": -0.2,
+        "lra_lu": -0.3,
+        "crest_factor_db": -0.53,
+        "stereo_correlation": -0.0165,
+        "stereo_width_hp250": 0.0848,
+        "harsh_3_5_9khz_pct": 0.17,
+        "shimmer_6_12khz_pct": 0.02,
+        "air_12_20khz_pct": 0.0,
+        "spectral_centroid_hz": 23.8
+      }
+    },
+    {
+      "pair_id": "P7_Add_Vocals_CityPop",
+      "before_file": "add-vocals-citypop-before.mp3",
+      "after_file": "add-vocals-citypop-after.mp3",
+      "before_sha256_prefix": "59733478670343d6",
+      "after_sha256_prefix": "21907c7f4917e79c",
+      "before": {
+        "integrated_lufs": -15.1,
+        "true_peak_dbtp": -0.4,
+        "lra_lu": 1.2,
+        "crest_factor_db": 16.8,
+        "stereo_correlation": 0.6669,
+        "stereo_width_hp250": 0.8096,
+        "harsh_3_5_9khz_pct": 0.3,
+        "shimmer_6_12khz_pct": 0.34,
+        "air_12_20khz_pct": 0.31,
+        "spectral_centroid_hz": 247.7
+      },
+      "after": {
+        "integrated_lufs": -14.4,
+        "true_peak_dbtp": -1.6,
+        "lra_lu": 1.0,
+        "crest_factor_db": 15.17,
+        "stereo_correlation": 0.9069,
+        "stereo_width_hp250": 0.2703,
+        "harsh_3_5_9khz_pct": 1.97,
+        "shimmer_6_12khz_pct": 1.61,
+        "air_12_20khz_pct": 0.27,
+        "spectral_centroid_hz": 479.4
+      },
+      "delta": {
+        "integrated_lufs": 0.7,
+        "true_peak_dbtp": -1.2,
+        "lra_lu": -0.2,
+        "crest_factor_db": -1.63,
+        "stereo_correlation": 0.24,
+        "stereo_width_hp250": -0.5393,
+        "harsh_3_5_9khz_pct": 1.67,
+        "shimmer_6_12khz_pct": 1.27,
+        "air_12_20khz_pct": -0.04,
+        "spectral_centroid_hz": 231.7
+      }
+    },
+    {
+      "pair_id": "P8_Remix_Rock_to_Acoustic",
+      "before_file": "remix-vocal-rock-before.mp3",
+      "after_file": "remix-vocal-acoustic-after.mp3",
+      "before_sha256_prefix": "e8c5881226daf202",
+      "after_sha256_prefix": "a966d6b94ac8973e",
+      "before": {
+        "integrated_lufs": -14.5,
+        "true_peak_dbtp": -4.2,
+        "lra_lu": 2.0,
+        "crest_factor_db": 12.22,
+        "stereo_correlation": 0.7606,
+        "stereo_width_hp250": 0.3675,
+        "harsh_3_5_9khz_pct": 4.28,
+        "shimmer_6_12khz_pct": 1.62,
+        "air_12_20khz_pct": 0.36,
+        "spectral_centroid_hz": 716.5
+      },
+      "after": {
+        "integrated_lufs": -13.1,
+        "true_peak_dbtp": -0.5,
+        "lra_lu": 6.6,
+        "crest_factor_db": 15.3,
+        "stereo_correlation": 0.8765,
+        "stereo_width_hp250": 0.2654,
+        "harsh_3_5_9khz_pct": 1.98,
+        "shimmer_6_12khz_pct": 1.29,
+        "air_12_20khz_pct": 0.13,
+        "spectral_centroid_hz": 634.6
+      },
+      "delta": {
+        "integrated_lufs": 1.4,
+        "true_peak_dbtp": 3.7,
+        "lra_lu": 4.6,
+        "crest_factor_db": 3.08,
+        "stereo_correlation": 0.1159,
+        "stereo_width_hp250": -0.1021,
+        "harsh_3_5_9khz_pct": -2.3,
+        "shimmer_6_12khz_pct": -0.33,
+        "air_12_20khz_pct": -0.23,
+        "spectral_centroid_hz": -81.9
+      }
+    },
+    {
+      "pair_id": "P9_Remix_Piano_to_Cinematic",
+      "before_file": "remix-piano-melody-before.mp3",
+      "after_file": "remix-cinematic-after.mp3",
+      "before_sha256_prefix": "b7bb8d89c26ac0ef",
+      "after_sha256_prefix": "e07d26e236615357",
+      "before": {
+        "integrated_lufs": -14.7,
+        "true_peak_dbtp": -3.6,
+        "lra_lu": 1.2,
+        "crest_factor_db": 13.64,
+        "stereo_correlation": 0.9985,
+        "stereo_width_hp250": 0.0293,
+        "harsh_3_5_9khz_pct": 0.03,
+        "shimmer_6_12khz_pct": 0.0,
+        "air_12_20khz_pct": 0.0,
+        "spectral_centroid_hz": 557.6
+      },
+      "after": {
+        "integrated_lufs": -17.5,
+        "true_peak_dbtp": -1.7,
+        "lra_lu": 9.4,
+        "crest_factor_db": 19.76,
+        "stereo_correlation": 0.4088,
+        "stereo_width_hp250": 0.7032,
+        "harsh_3_5_9khz_pct": 1.57,
+        "shimmer_6_12khz_pct": 0.39,
+        "air_12_20khz_pct": 0.06,
+        "spectral_centroid_hz": 646.4
+      },
+      "delta": {
+        "integrated_lufs": -2.8,
+        "true_peak_dbtp": 1.9,
+        "lra_lu": 8.2,
+        "crest_factor_db": 6.12,
+        "stereo_correlation": -0.5897,
+        "stereo_width_hp250": 0.6739,
+        "harsh_3_5_9khz_pct": 1.54,
+        "shimmer_6_12khz_pct": 0.39,
+        "air_12_20khz_pct": 0.06,
+        "spectral_centroid_hz": 88.8
+      }
+    },
+    {
+      "pair_id": "P10_DSP_Key_BPM_Shift",
+      "before_file": "key-bpm-demo.mp3",
+      "after_file": "key-bpm-demo-changed.mp3",
+      "before_sha256_prefix": "01b11773e66578d0",
+      "after_sha256_prefix": "21ceed2972cdf9ee",
+      "before": {
+        "integrated_lufs": -13.4,
+        "true_peak_dbtp": -1.3,
+        "lra_lu": 0.9,
+        "crest_factor_db": 13.31,
+        "stereo_correlation": 0.9603,
+        "stereo_width_hp250": 0.1794,
+        "harsh_3_5_9khz_pct": 0.15,
+        "shimmer_6_12khz_pct": 0.14,
+        "air_12_20khz_pct": 0.08,
+        "spectral_centroid_hz": 219.5
+      },
+      "after": {
+        "integrated_lufs": -13.6,
+        "true_peak_dbtp": -1.2,
+        "lra_lu": 1.0,
+        "crest_factor_db": 13.55,
+        "stereo_correlation": 0.9609,
+        "stereo_width_hp250": 0.1801,
+        "harsh_3_5_9khz_pct": 0.15,
+        "shimmer_6_12khz_pct": 0.14,
+        "air_12_20khz_pct": 0.09,
+        "spectral_centroid_hz": 200.1
+      },
+      "delta": {
+        "integrated_lufs": -0.2,
+        "true_peak_dbtp": 0.1,
+        "lra_lu": 0.1,
+        "crest_factor_db": 0.24,
+        "stereo_correlation": 0.0006,
+        "stereo_width_hp250": 0.0007,
+        "harsh_3_5_9khz_pct": 0.0,
+        "shimmer_6_12khz_pct": 0.0,
+        "air_12_20khz_pct": 0.01,
+        "spectral_centroid_hz": -19.4
+      }
+    },
+    {
+      "pair_id": "P11_Track_Extension",
+      "before_file": "extend-before.mp3",
+      "after_file": "extend-after.mp3",
+      "before_sha256_prefix": "2fa1c81ea9f33605",
+      "after_sha256_prefix": "7257d705ec9d7e02",
+      "before": {
+        "integrated_lufs": -16.0,
+        "true_peak_dbtp": -4.3,
+        "lra_lu": 1.0,
+        "crest_factor_db": 14.72,
+        "stereo_correlation": 0.2821,
+        "stereo_width_hp250": 0.7485,
+        "harsh_3_5_9khz_pct": 0.03,
+        "shimmer_6_12khz_pct": 0.01,
+        "air_12_20khz_pct": 0.0,
+        "spectral_centroid_hz": 391.0
+      },
+      "after": {
+        "integrated_lufs": -15.1,
+        "true_peak_dbtp": -2.4,
+        "lra_lu": 2.2,
+        "crest_factor_db": 13.83,
+        "stereo_correlation": 0.3602,
+        "stereo_width_hp250": 0.676,
+        "harsh_3_5_9khz_pct": 0.05,
+        "shimmer_6_12khz_pct": 0.01,
+        "air_12_20khz_pct": 0.0,
+        "spectral_centroid_hz": 476.0
+      },
+      "delta": {
+        "integrated_lufs": 0.9,
+        "true_peak_dbtp": 1.9,
+        "lra_lu": 1.2,
+        "crest_factor_db": -0.89,
+        "stereo_correlation": 0.0781,
+        "stereo_width_hp250": -0.0725,
+        "harsh_3_5_9khz_pct": 0.02,
+        "shimmer_6_12khz_pct": 0.0,
+        "air_12_20khz_pct": 0.0,
+        "spectral_centroid_hz": 85.0
+      }
+    }
+  ],
+  "provenance_verification": {
+    "streaming_sha256_benchmark": {
+      "files_hashed": 52,
+      "total_bytes": 22010072,
+      "chunk_size_bytes": 4194304,
+      "aggregate_hash_time_ms": 92.79,
+      "effective_throughput_mb_per_sec": 226.2
+    },
+    "suite_a_canonical_evidence_chain": {
+      "schema_version": "2.0",
+      "primary_file": "record-vocals-cases/acoustic-human-mix.mp3",
+      "primary_sha256": "c8991b9e1d694bef62af0e2ba6f0463bb9927b2540f1988c6323d05019a4d48e",
+      "linked_sources": [
+        {
+          "role": "ai_draft",
+          "file": "record-vocals-cases/acoustic-ai-original.mp3",
+          "sha256": "038d63da697f0476b6fe8e1dc89202761de6fb660beda3edab9f4f73acb09b6a"
+        },
+        {
+          "role": "stems_or_humanized",
+          "file": "record-vocals-cases/acoustic-backing.mp3",
+          "sha256": "1dd6a37c16069ff40cdffdca819665e869415f440ee2b55a46e7ba0fd0d3587f"
+        }
+      ],
+      "canonical_json_bytes": 1212,
+      "evidence_chain_root_sha256": "e6dc0d79820d823467796c119fbe0a96bf4c45e3630327f7bff0ba6651c157cb"
+    },
+    "public_proof_fixture_verification": {
+      "expected_manifest_primary_sha256": "5674ffc7e2a819b04d1f73c2a91b8e604a3d5f1c7e9082b4a6c1d3e5f7a995e2",
+      "rfc3161_sample_fixture": {
+        "file": "sample-timestamp.tsr",
+        "byte_length": 165,
+        "der_structure_valid": true,
+        "pki_status": 0,
+        "content_type_oid": "1.2.840.113549.1.7.2",
+        "econtent_type_oid": "1.2.840.113549.1.9.16.1.4",
+        "policy_oid": "2.16.840.1.114412.7.1",
+        "hash_algorithm_oid": "2.16.840.1.101.3.4.2.1",
+        "message_hash_sha256": "5674ffc7e2a819b04d1f73c2a91b8e604a3d5f1c7e9082b4a6c1d3e5f7a995e2",
+        "serial_hex": "77304C56DA5CABE3",
+        "gen_time_raw": "20261219142210.076Z",
+        "has_cms_signer_infos": false,
+        "note": "Structural ASN.1 DER sample fixture without CA signerInfos (production proofs include DigiCert/freeTSA X.509 signerInfos)",
+        "expected_sha256_matches": true
+      },
+      "opentimestamps_sample_fixture": {
+        "file": "sample-timestamp.ots",
+        "byte_length": 132,
+        "ots_v1_header_valid": true,
+        "version": 1,
+        "hash_op_hex": "0x08",
+        "digest_sha256": "5674ffc7e2a819b04d1f73c2a91b8e604a3d5f1c7e9082b4a6c1d3e5f7a995e2",
+        "merkle_ops_executed": 2,
+        "commitment_hex": "269960a9c769ee130fa50d313126f531f950fc8dce7c5ac9f2d2f3aa8484bab5",
+        "status": "pending",
+        "pending_calendar_uri": "https://alice.btc.calendar.opentimestamps.org",
+        "bitcoin_block_height": null,
+        "expected_sha256_matches": true
+      }
+    }
+  },
+  "tracks": [
+    {
+      "file": "record-vocals-cases/acoustic-ai-original.mp3",
+      "suite": "suite_a_vocal_overdub",
+      "role": "ai_original",
+      "sha256": "038d63da697f0476b6fe8e1dc89202761de6fb660beda3edab9f4f73acb09b6a",
+      "hash_time_ms": 2.008,
+      "file_size_bytes": 288809,
+      "duration_sec": 18.051,
+      "source_bitrate_kbps": 128.0,
+      "codec": "mp3",
+      "source_sample_rate_hz": 44100,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -13.8,
+        "loudness_range_lu": 3.6,
+        "true_peak_dbtp": -2.5
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -2.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "optimal",
+        "overall_status": "optimal",
+        "recommended_gain_db": -0.2
+      },
+      "time_domain": {
+        "rms_dbfs": -16.68,
+        "sample_peak_dbfs": -2.72,
+        "crest_factor_db": 13.96,
+        "dynamic_range_p95_p10_db": 9.06,
+        "stereo_correlation": 0.9582,
+        "stereo_width_side_mid_full": 0.1461,
+        "stereo_width_side_mid_hp250": 0.1126
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 423,
+        "band_20_250hz_pct": 23.56,
+        "band_250_3500hz_pct": 72.31,
+        "band_3500_9000hz_pct": 2.81,
+        "band_6000_12000hz_pct": 2.01,
+        "band_12000_20000hz_pct": 0.22,
+        "spectral_centroid_hz": 752.1,
+        "spectral_rolloff_85_hz": 867.2,
+        "spectral_flatness_6_12khz": 0.9264
+      }
+    },
+    {
+      "file": "record-vocals-cases/acoustic-backing.mp3",
+      "suite": "suite_a_vocal_overdub",
+      "role": "isolated_backing",
+      "sha256": "1dd6a37c16069ff40cdffdca819665e869415f440ee2b55a46e7ba0fd0d3587f",
+      "hash_time_ms": 0.981,
+      "file_size_bytes": 288809,
+      "duration_sec": 18.051,
+      "source_bitrate_kbps": 128.0,
+      "codec": "mp3",
+      "source_sample_rate_hz": 44100,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -16.0,
+        "loudness_range_lu": 7.3,
+        "true_peak_dbtp": -0.5
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "clipping_risk",
+        "overall_status": "clipping_risk",
+        "recommended_gain_db": 2.0
+      },
+      "time_domain": {
+        "rms_dbfs": -18.57,
+        "sample_peak_dbfs": -0.75,
+        "crest_factor_db": 17.82,
+        "dynamic_range_p95_p10_db": 14.56,
+        "stereo_correlation": 0.9002,
+        "stereo_width_side_mid_full": 0.2297,
+        "stereo_width_side_mid_hp250": 0.2407
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 423,
+        "band_20_250hz_pct": 82.22,
+        "band_250_3500hz_pct": 17.72,
+        "band_3500_9000hz_pct": 0.03,
+        "band_6000_12000hz_pct": 0.03,
+        "band_12000_20000hz_pct": 0.01,
+        "spectral_centroid_hz": 199.7,
+        "spectral_rolloff_85_hz": 257.8,
+        "spectral_flatness_6_12khz": 0.9143
+      }
+    },
+    {
+      "file": "record-vocals-cases/acoustic-human-mix.mp3",
+      "suite": "suite_a_vocal_overdub",
+      "role": "human_vocal_mix",
+      "sha256": "c8991b9e1d694bef62af0e2ba6f0463bb9927b2540f1988c6323d05019a4d48e",
+      "hash_time_ms": 1.0,
+      "file_size_bytes": 289227,
+      "duration_sec": 18.077,
+      "source_bitrate_kbps": 128.0,
+      "codec": "mp3",
+      "source_sample_rate_hz": 44100,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -13.5,
+        "loudness_range_lu": 2.9,
+        "true_peak_dbtp": -2.5
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -2.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "optimal",
+        "overall_status": "optimal",
+        "recommended_gain_db": -0.5
+      },
+      "time_domain": {
+        "rms_dbfs": -16.53,
+        "sample_peak_dbfs": -2.53,
+        "crest_factor_db": 14.0,
+        "dynamic_range_p95_p10_db": 12.04,
+        "stereo_correlation": 0.9749,
+        "stereo_width_side_mid_full": 0.1127,
+        "stereo_width_side_mid_hp250": 0.0904
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 423,
+        "band_20_250hz_pct": 48.07,
+        "band_250_3500hz_pct": 47.88,
+        "band_3500_9000hz_pct": 3.86,
+        "band_6000_12000hz_pct": 1.35,
+        "band_12000_20000hz_pct": 0.01,
+        "spectral_centroid_hz": 556.2,
+        "spectral_rolloff_85_hz": 562.5,
+        "spectral_flatness_6_12khz": 0.5205
+      }
+    },
+    {
+      "file": "vocal-replacer-cases/case1-voice.mp3",
+      "suite": "suite_b_vocal_replacer_citypop",
+      "role": "reference_voice",
+      "sha256": "5c23c21599c05f40bd261c6f513131c5e1486c4767320ce35203e7d19a3b7ab8",
+      "hash_time_ms": 1.453,
+      "file_size_bytes": 146688,
+      "duration_sec": 9.075,
+      "source_bitrate_kbps": 129.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 24000,
+      "source_channels": 1,
+      "ebur128": {
+        "integrated_lufs": -25.1,
+        "loudness_range_lu": 2.3,
+        "true_peak_dbtp": -7.6
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 11.1
+      },
+      "time_domain": {
+        "rms_dbfs": -28.63,
+        "sample_peak_dbfs": -10.64,
+        "crest_factor_db": 17.99,
+        "dynamic_range_p95_p10_db": 9.19,
+        "stereo_correlation": 1.0,
+        "stereo_width_side_mid_full": 0.0,
+        "stereo_width_side_mid_hp250": 0.0
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 424,
+        "band_20_250hz_pct": 49.13,
+        "band_250_3500hz_pct": 47.24,
+        "band_3500_9000hz_pct": 1.99,
+        "band_6000_12000hz_pct": 2.53,
+        "band_12000_20000hz_pct": 0.0,
+        "spectral_centroid_hz": 656.4,
+        "spectral_rolloff_85_hz": 562.5,
+        "spectral_flatness_6_12khz": 0.1719
+      }
+    },
+    {
+      "file": "vocal-replacer-cases/case1-target.mp3",
+      "suite": "suite_b_vocal_replacer_citypop",
+      "role": "target_song",
+      "sha256": "cc8935f210a485d2ab2edde1eede652d6a31e2181c82a1108f6778590c7566d9",
+      "hash_time_ms": 1.465,
+      "file_size_bytes": 448896,
+      "duration_sec": 28.0,
+      "source_bitrate_kbps": 128.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -14.9,
+        "loudness_range_lu": 1.9,
+        "true_peak_dbtp": -3.0
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "optimal",
+        "overall_status": "optimal",
+        "recommended_gain_db": 0.9
+      },
+      "time_domain": {
+        "rms_dbfs": -17.76,
+        "sample_peak_dbfs": -3.39,
+        "crest_factor_db": 14.37,
+        "dynamic_range_p95_p10_db": 3.69,
+        "stereo_correlation": 0.8217,
+        "stereo_width_side_mid_full": 0.3129,
+        "stereo_width_side_mid_hp250": 0.4012
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 656,
+        "band_20_250hz_pct": 50.91,
+        "band_250_3500hz_pct": 45.04,
+        "band_3500_9000hz_pct": 1.8,
+        "band_6000_12000hz_pct": 2.67,
+        "band_12000_20000hz_pct": 0.65,
+        "spectral_centroid_hz": 770.5,
+        "spectral_rolloff_85_hz": 960.9,
+        "spectral_flatness_6_12khz": 0.9349
+      }
+    },
+    {
+      "file": "vocal-replacer-cases/case1-covered.mp3",
+      "suite": "suite_b_vocal_replacer_citypop",
+      "role": "covered_output",
+      "sha256": "1a94325d6b46b5c842989d9b20cf7b9dc447297aa7e22809927a19e8e0e79786",
+      "hash_time_ms": 0.751,
+      "file_size_bytes": 448512,
+      "duration_sec": 27.98,
+      "source_bitrate_kbps": 128.2,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -15.7,
+        "loudness_range_lu": 1.8,
+        "true_peak_dbtp": -4.8
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "optimal",
+        "overall_status": "optimal",
+        "recommended_gain_db": 1.7
+      },
+      "time_domain": {
+        "rms_dbfs": -18.45,
+        "sample_peak_dbfs": -5.44,
+        "crest_factor_db": 13.01,
+        "dynamic_range_p95_p10_db": 4.25,
+        "stereo_correlation": 0.9371,
+        "stereo_width_side_mid_full": 0.1802,
+        "stereo_width_side_mid_hp250": 0.1842
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 655,
+        "band_20_250hz_pct": 22.36,
+        "band_250_3500hz_pct": 75.34,
+        "band_3500_9000hz_pct": 1.87,
+        "band_6000_12000hz_pct": 1.43,
+        "band_12000_20000hz_pct": 0.1,
+        "spectral_centroid_hz": 689.0,
+        "spectral_rolloff_85_hz": 843.8,
+        "spectral_flatness_6_12khz": 0.7098
+      }
+    },
+    {
+      "file": "vocal-replacer-cases/case2-voice.mp3",
+      "suite": "suite_b_vocal_replacer_acoustic",
+      "role": "reference_voice",
+      "sha256": "3c126f9efc745323f75a9d22dd1a66978b8f5f5d7a23b89a80844ef17db7e431",
+      "hash_time_ms": 0.857,
+      "file_size_bytes": 169344,
+      "duration_sec": 10.5,
+      "source_bitrate_kbps": 129.0,
+      "codec": "mp3",
+      "source_sample_rate_hz": 24000,
+      "source_channels": 1,
+      "ebur128": {
+        "integrated_lufs": -27.5,
+        "loudness_range_lu": 3.8,
+        "true_peak_dbtp": -3.8
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 13.5
+      },
+      "time_domain": {
+        "rms_dbfs": -30.98,
+        "sample_peak_dbfs": -6.82,
+        "crest_factor_db": 24.15,
+        "dynamic_range_p95_p10_db": 8.26,
+        "stereo_correlation": 1.0,
+        "stereo_width_side_mid_full": 0.0,
+        "stereo_width_side_mid_hp250": 0.0
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 491,
+        "band_20_250hz_pct": 33.83,
+        "band_250_3500hz_pct": 60.31,
+        "band_3500_9000hz_pct": 5.72,
+        "band_6000_12000hz_pct": 3.03,
+        "band_12000_20000hz_pct": 0.0,
+        "spectral_centroid_hz": 829.7,
+        "spectral_rolloff_85_hz": 1171.9,
+        "spectral_flatness_6_12khz": 0.0939
+      }
+    },
+    {
+      "file": "vocal-replacer-cases/case2-target.mp3",
+      "suite": "suite_b_vocal_replacer_acoustic",
+      "role": "target_song",
+      "sha256": "ad1ea6a2c6832522bb07ac81b5022877d16976609317a6a89923740c463f4610",
+      "hash_time_ms": 1.287,
+      "file_size_bytes": 448896,
+      "duration_sec": 28.0,
+      "source_bitrate_kbps": 128.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -13.5,
+        "loudness_range_lu": 6.7,
+        "true_peak_dbtp": -0.6
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -2.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "clipping_risk",
+        "overall_status": "clipping_risk",
+        "recommended_gain_db": -0.5
+      },
+      "time_domain": {
+        "rms_dbfs": -16.58,
+        "sample_peak_dbfs": -0.78,
+        "crest_factor_db": 15.8,
+        "dynamic_range_p95_p10_db": 11.86,
+        "stereo_correlation": 0.8792,
+        "stereo_width_side_mid_full": 0.2536,
+        "stereo_width_side_mid_hp250": 0.2596
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 656,
+        "band_20_250hz_pct": 34.58,
+        "band_250_3500hz_pct": 62.55,
+        "band_3500_9000hz_pct": 2.05,
+        "band_6000_12000hz_pct": 1.33,
+        "band_12000_20000hz_pct": 0.13,
+        "spectral_centroid_hz": 635.0,
+        "spectral_rolloff_85_hz": 773.4,
+        "spectral_flatness_6_12khz": 0.9262
+      }
+    },
+    {
+      "file": "vocal-replacer-cases/case2-covered.mp3",
+      "suite": "suite_b_vocal_replacer_acoustic",
+      "role": "covered_output",
+      "sha256": "198dc3ea90206cf22f9c3db399a6b8b1ee7ba9f4de9bd61dc3b674dfb1ad69f8",
+      "hash_time_ms": 2.26,
+      "file_size_bytes": 448512,
+      "duration_sec": 27.98,
+      "source_bitrate_kbps": 128.2,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -17.9,
+        "loudness_range_lu": 3.7,
+        "true_peak_dbtp": -6.6
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 3.9
+      },
+      "time_domain": {
+        "rms_dbfs": -20.96,
+        "sample_peak_dbfs": -6.93,
+        "crest_factor_db": 14.04,
+        "dynamic_range_p95_p10_db": 13.44,
+        "stereo_correlation": 0.9329,
+        "stereo_width_side_mid_full": 0.1863,
+        "stereo_width_side_mid_hp250": 0.2096
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 655,
+        "band_20_250hz_pct": 52.17,
+        "band_250_3500hz_pct": 44.76,
+        "band_3500_9000hz_pct": 2.91,
+        "band_6000_12000hz_pct": 1.24,
+        "band_12000_20000hz_pct": 0.0,
+        "spectral_centroid_hz": 509.0,
+        "spectral_rolloff_85_hz": 656.2,
+        "spectral_flatness_6_12khz": 0.4683
+      }
+    },
+    {
+      "file": "vocal-replacer-cases/case3-voice.mp3",
+      "suite": "suite_b_vocal_replacer_rock",
+      "role": "reference_voice",
+      "sha256": "ec52b9db8a6b529c172c7868cc3bc29c4c2b0c28307648e732ebb825922ac153",
+      "hash_time_ms": 0.609,
+      "file_size_bytes": 145920,
+      "duration_sec": 9.026,
+      "source_bitrate_kbps": 129.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 24000,
+      "source_channels": 1,
+      "ebur128": {
+        "integrated_lufs": -27.5,
+        "loudness_range_lu": 4.5,
+        "true_peak_dbtp": -9.3
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 13.5
+      },
+      "time_domain": {
+        "rms_dbfs": -30.51,
+        "sample_peak_dbfs": -12.33,
+        "crest_factor_db": 18.18,
+        "dynamic_range_p95_p10_db": 12.53,
+        "stereo_correlation": 1.0,
+        "stereo_width_side_mid_full": 0.0,
+        "stereo_width_side_mid_hp250": 0.0
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 422,
+        "band_20_250hz_pct": 41.35,
+        "band_250_3500hz_pct": 57.62,
+        "band_3500_9000hz_pct": 0.97,
+        "band_6000_12000hz_pct": 0.3,
+        "band_12000_20000hz_pct": 0.0,
+        "spectral_centroid_hz": 450.1,
+        "spectral_rolloff_85_hz": 656.2,
+        "spectral_flatness_6_12khz": 0.2301
+      }
+    },
+    {
+      "file": "vocal-replacer-cases/case3-target.mp3",
+      "suite": "suite_b_vocal_replacer_rock",
+      "role": "target_song",
+      "sha256": "201ca0eaa3ded1a3643dd835116e5e3ef3e609c3f12efaba6404e3def42c1681",
+      "hash_time_ms": 1.084,
+      "file_size_bytes": 436224,
+      "duration_sec": 27.2,
+      "source_bitrate_kbps": 128.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -15.0,
+        "loudness_range_lu": 2.0,
+        "true_peak_dbtp": -4.4
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "optimal",
+        "overall_status": "optimal",
+        "recommended_gain_db": 1.0
+      },
+      "time_domain": {
+        "rms_dbfs": -17.95,
+        "sample_peak_dbfs": -5.29,
+        "crest_factor_db": 12.66,
+        "dynamic_range_p95_p10_db": 3.0,
+        "stereo_correlation": 0.7563,
+        "stereo_width_side_mid_full": 0.3726,
+        "stereo_width_side_mid_hp250": 0.3754
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 637,
+        "band_20_250hz_pct": 66.54,
+        "band_250_3500hz_pct": 28.33,
+        "band_3500_9000hz_pct": 4.06,
+        "band_6000_12000hz_pct": 1.55,
+        "band_12000_20000hz_pct": 0.45,
+        "spectral_centroid_hz": 714.0,
+        "spectral_rolloff_85_hz": 1031.2,
+        "spectral_flatness_6_12khz": 0.9596
+      }
+    },
+    {
+      "file": "vocal-replacer-cases/case3-covered.mp3",
+      "suite": "suite_b_vocal_replacer_rock",
+      "role": "covered_output",
+      "sha256": "edc8322b39796031613e4a761ffa7950ba96ff634f55cb1e3612f5fe76c2185d",
+      "hash_time_ms": 0.912,
+      "file_size_bytes": 435840,
+      "duration_sec": 27.18,
+      "source_bitrate_kbps": 128.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -16.1,
+        "loudness_range_lu": 1.7,
+        "true_peak_dbtp": -5.3
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 2.1
+      },
+      "time_domain": {
+        "rms_dbfs": -18.83,
+        "sample_peak_dbfs": -5.71,
+        "crest_factor_db": 13.12,
+        "dynamic_range_p95_p10_db": 3.64,
+        "stereo_correlation": 0.8486,
+        "stereo_width_side_mid_full": 0.2863,
+        "stereo_width_side_mid_hp250": 0.2201
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 637,
+        "band_20_250hz_pct": 49.3,
+        "band_250_3500hz_pct": 48.17,
+        "band_3500_9000hz_pct": 2.07,
+        "band_6000_12000hz_pct": 1.06,
+        "band_12000_20000hz_pct": 0.1,
+        "spectral_centroid_hz": 594.5,
+        "spectral_rolloff_85_hz": 867.2,
+        "spectral_flatness_6_12khz": 0.8715
+      }
+    },
+    {
+      "file": "cases/acoustic-remix/original.mp3",
+      "suite": "suite_c_12stem_decomposition",
+      "role": "full_original",
+      "sha256": "819b9b86e9d6a7b4b4614ce5a63c0420557c5638c738f00af27cd838d09fa6d3",
+      "hash_time_ms": 1.267,
+      "file_size_bytes": 601005,
+      "duration_sec": 30.0,
+      "source_bitrate_kbps": 160.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -13.3,
+        "loudness_range_lu": 4.7,
+        "true_peak_dbtp": -1.8
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -2.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "clipping_risk",
+        "overall_status": "clipping_risk",
+        "recommended_gain_db": -0.7
+      },
+      "time_domain": {
+        "rms_dbfs": -16.28,
+        "sample_peak_dbfs": -1.86,
+        "crest_factor_db": 14.43,
+        "dynamic_range_p95_p10_db": 8.98,
+        "stereo_correlation": 0.8987,
+        "stereo_width_side_mid_full": 0.231,
+        "stereo_width_side_mid_hp250": 0.2334
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 32.07,
+        "band_250_3500hz_pct": 64.83,
+        "band_3500_9000hz_pct": 2.16,
+        "band_6000_12000hz_pct": 1.53,
+        "band_12000_20000hz_pct": 0.16,
+        "spectral_centroid_hz": 659.7,
+        "spectral_rolloff_85_hz": 796.9,
+        "spectral_flatness_6_12khz": 0.9332
+      }
+    },
+    {
+      "file": "cases/acoustic-remix/instrumental.mp3",
+      "suite": "suite_c_12stem_decomposition",
+      "role": "2stem_instrumental",
+      "sha256": "034a06f84eb711ea614142fd837033d4373b6feb79009c68d29cac22b445f3bf",
+      "hash_time_ms": 1.269,
+      "file_size_bytes": 601025,
+      "duration_sec": 30.0,
+      "source_bitrate_kbps": 160.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -16.3,
+        "loudness_range_lu": 11.6,
+        "true_peak_dbtp": -1.2
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 2.3
+      },
+      "time_domain": {
+        "rms_dbfs": -19.82,
+        "sample_peak_dbfs": -2.24,
+        "crest_factor_db": 17.58,
+        "dynamic_range_p95_p10_db": 17.9,
+        "stereo_correlation": 0.7971,
+        "stereo_width_side_mid_full": 0.3366,
+        "stereo_width_side_mid_hp250": 0.4104
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 54.05,
+        "band_250_3500hz_pct": 45.91,
+        "band_3500_9000hz_pct": 0.03,
+        "band_6000_12000hz_pct": 0.02,
+        "band_12000_20000hz_pct": 0.01,
+        "spectral_centroid_hz": 375.8,
+        "spectral_rolloff_85_hz": 750.0,
+        "spectral_flatness_6_12khz": 0.9424
+      }
+    },
+    {
+      "file": "cases/acoustic-remix/midi/midi_preview.mp3",
+      "suite": "suite_c_12stem_decomposition",
+      "role": "midi_resynthesis",
+      "sha256": "e6a3876697553a04fa14beab7a7e55d474658d1d279531dc5d2caa4fb88bced4",
+      "hash_time_ms": 1.12,
+      "file_size_bytes": 600960,
+      "duration_sec": 30.0,
+      "source_bitrate_kbps": 160.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -14.4,
+        "loudness_range_lu": 7.7,
+        "true_peak_dbtp": -1.8
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "optimal",
+        "overall_status": "optimal",
+        "recommended_gain_db": 0.4
+      },
+      "time_domain": {
+        "rms_dbfs": -18.2,
+        "sample_peak_dbfs": -1.78,
+        "crest_factor_db": 16.41,
+        "dynamic_range_p95_p10_db": 18.19,
+        "stereo_correlation": 1.0,
+        "stereo_width_side_mid_full": 0.0,
+        "stereo_width_side_mid_hp250": 0.0
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 7.96,
+        "band_250_3500hz_pct": 91.66,
+        "band_3500_9000hz_pct": 0.37,
+        "band_6000_12000hz_pct": 0.06,
+        "band_12000_20000hz_pct": 0.0,
+        "spectral_centroid_hz": 710.1,
+        "spectral_rolloff_85_hz": 1218.8,
+        "spectral_flatness_6_12khz": 0.3059
+      }
+    },
+    {
+      "file": "cases/acoustic-remix/stems/vocals.mp3",
+      "suite": "suite_c_12stem_decomposition",
+      "role": "stem_vocals",
+      "sha256": "12ba6220ab0ca13e5e3627456620a19e88a3dd8ed84d9ebcb87ffe8171c193c1",
+      "hash_time_ms": 1.228,
+      "file_size_bytes": 481075,
+      "duration_sec": 30.0,
+      "source_bitrate_kbps": 128.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -16.5,
+        "loudness_range_lu": 9.4,
+        "true_peak_dbtp": -0.5
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "clipping_risk",
+        "overall_status": "clipping_risk",
+        "recommended_gain_db": 2.5
+      },
+      "time_domain": {
+        "rms_dbfs": -21.19,
+        "sample_peak_dbfs": -0.8,
+        "crest_factor_db": 20.39,
+        "dynamic_range_p95_p10_db": 29.48,
+        "stereo_correlation": 0.9952,
+        "stereo_width_side_mid_full": 0.049,
+        "stereo_width_side_mid_hp250": 0.0495
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 6.45,
+        "band_250_3500hz_pct": 88.79,
+        "band_3500_9000hz_pct": 3.41,
+        "band_6000_12000hz_pct": 2.17,
+        "band_12000_20000hz_pct": 0.2,
+        "spectral_centroid_hz": 828.2,
+        "spectral_rolloff_85_hz": 937.5,
+        "spectral_flatness_6_12khz": 0.9114
+      }
+    },
+    {
+      "file": "cases/acoustic-remix/stems/backing_vocals.mp3",
+      "suite": "suite_c_12stem_decomposition",
+      "role": "stem_backing_vocals",
+      "sha256": "d1bc772b34dfe643207bd03190f52580c3001dfbb66558e2b53da19d8c8ebc0f",
+      "hash_time_ms": 0.801,
+      "file_size_bytes": 121074,
+      "duration_sec": 30.014,
+      "source_bitrate_kbps": 32.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -70.0,
+        "loudness_range_lu": 0.0,
+        "true_peak_dbtp": -103.0
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 56.0
+      },
+      "time_domain": {
+        "rms_dbfs": -121.32,
+        "sample_peak_dbfs": -90.31,
+        "crest_factor_db": 31.01,
+        "dynamic_range_p95_p10_db": null,
+        "stereo_correlation": 0.0235,
+        "stereo_width_side_mid_full": 0.9801,
+        "stereo_width_side_mid_hp250": 0.99
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 82.65,
+        "band_250_3500hz_pct": 2.76,
+        "band_3500_9000hz_pct": 9.67,
+        "band_6000_12000hz_pct": 8.33,
+        "band_12000_20000hz_pct": 3.66,
+        "spectral_centroid_hz": 1375.7,
+        "spectral_rolloff_85_hz": 1265.6,
+        "spectral_flatness_6_12khz": 0.037
+      }
+    },
+    {
+      "file": "cases/acoustic-remix/stems/drums.mp3",
+      "suite": "suite_c_12stem_decomposition",
+      "role": "stem_drums",
+      "sha256": "62a2879151dbb009027476ec049c98c2d219e12ec8dcb5c1197bb566f4c1311f",
+      "hash_time_ms": 1.294,
+      "file_size_bytes": 480832,
+      "duration_sec": 30.0,
+      "source_bitrate_kbps": 128.2,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -44.8,
+        "loudness_range_lu": 4.8,
+        "true_peak_dbtp": -23.8
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 30.8
+      },
+      "time_domain": {
+        "rms_dbfs": -58.95,
+        "sample_peak_dbfs": -24.13,
+        "crest_factor_db": 34.82,
+        "dynamic_range_p95_p10_db": 8.55,
+        "stereo_correlation": 0.2378,
+        "stereo_width_side_mid_full": 0.7852,
+        "stereo_width_side_mid_hp250": 0.7856
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 0.12,
+        "band_250_3500hz_pct": 42.17,
+        "band_3500_9000hz_pct": 32.36,
+        "band_6000_12000hz_pct": 32.15,
+        "band_12000_20000hz_pct": 8.52,
+        "spectral_centroid_hz": 5763.8,
+        "spectral_rolloff_85_hz": 11039.1,
+        "spectral_flatness_6_12khz": 0.8712
+      }
+    },
+    {
+      "file": "cases/acoustic-remix/stems/bass.mp3",
+      "suite": "suite_c_12stem_decomposition",
+      "role": "stem_bass",
+      "sha256": "0439a0cf6b8bb2315dfab32ca9f143e6a6183957e4615e1720779592735c40f9",
+      "hash_time_ms": 1.59,
+      "file_size_bytes": 120829,
+      "duration_sec": 30.014,
+      "source_bitrate_kbps": 32.2,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -70.0,
+        "loudness_range_lu": 0.0,
+        "true_peak_dbtp": -103.0
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 56.0
+      },
+      "time_domain": {
+        "rms_dbfs": -121.59,
+        "sample_peak_dbfs": -96.33,
+        "crest_factor_db": 25.26,
+        "dynamic_range_p95_p10_db": null,
+        "stereo_correlation": 0.0,
+        "stereo_width_side_mid_full": 1.0,
+        "stereo_width_side_mid_hp250": 1.0619
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 82.8,
+        "band_250_3500hz_pct": 2.1,
+        "band_3500_9000hz_pct": 10.0,
+        "band_6000_12000hz_pct": 8.63,
+        "band_12000_20000hz_pct": 3.79,
+        "spectral_centroid_hz": 1411.7,
+        "spectral_rolloff_85_hz": 4992.2,
+        "spectral_flatness_6_12khz": 0.033
+      }
+    },
+    {
+      "file": "cases/acoustic-remix/stems/guitar.mp3",
+      "suite": "suite_c_12stem_decomposition",
+      "role": "stem_guitar",
+      "sha256": "9bc0efb6ca1981c900e75d123118dd6dbf047025bc0a162a3862da4f10dcf9fa",
+      "hash_time_ms": 1.094,
+      "file_size_bytes": 480833,
+      "duration_sec": 30.0,
+      "source_bitrate_kbps": 128.2,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -19.9,
+        "loudness_range_lu": 20.4,
+        "true_peak_dbtp": -2.4
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 5.9
+      },
+      "time_domain": {
+        "rms_dbfs": -23.83,
+        "sample_peak_dbfs": -2.74,
+        "crest_factor_db": 21.08,
+        "dynamic_range_p95_p10_db": 26.91,
+        "stereo_correlation": 0.9057,
+        "stereo_width_side_mid_full": 0.2227,
+        "stereo_width_side_mid_hp250": 0.2305
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 82.33,
+        "band_250_3500hz_pct": 17.59,
+        "band_3500_9000hz_pct": 0.04,
+        "band_6000_12000hz_pct": 0.05,
+        "band_12000_20000hz_pct": 0.02,
+        "spectral_centroid_hz": 200.2,
+        "spectral_rolloff_85_hz": 257.8,
+        "spectral_flatness_6_12khz": 0.9314
+      }
+    },
+    {
+      "file": "cases/acoustic-remix/stems/keyboard.mp3",
+      "suite": "suite_c_12stem_decomposition",
+      "role": "stem_keyboard",
+      "sha256": "c85fe10b30a074dd9fd3750dc8fcfda6d7f365d20d11562fcfe4e31cd295d179",
+      "hash_time_ms": 1.937,
+      "file_size_bytes": 480835,
+      "duration_sec": 30.0,
+      "source_bitrate_kbps": 128.2,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -15.2,
+        "loudness_range_lu": 23.7,
+        "true_peak_dbtp": -2.7
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "optimal",
+        "overall_status": "optimal",
+        "recommended_gain_db": 1.2
+      },
+      "time_domain": {
+        "rms_dbfs": -24.01,
+        "sample_peak_dbfs": -4.05,
+        "crest_factor_db": 19.96,
+        "dynamic_range_p95_p10_db": 30.53,
+        "stereo_correlation": 0.6778,
+        "stereo_width_side_mid_full": 0.4383,
+        "stereo_width_side_mid_hp250": 0.458
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 18.11,
+        "band_250_3500hz_pct": 81.88,
+        "band_3500_9000hz_pct": 0.01,
+        "band_6000_12000hz_pct": 0.0,
+        "band_12000_20000hz_pct": 0.0,
+        "spectral_centroid_hz": 615.2,
+        "spectral_rolloff_85_hz": 890.6,
+        "spectral_flatness_6_12khz": 0.6777
+      }
+    },
+    {
+      "file": "cases/acoustic-remix/stems/percussion.mp3",
+      "suite": "suite_c_12stem_decomposition",
+      "role": "stem_percussion",
+      "sha256": "5620ffa8daa8a7f7d535ab3da21323eb57cbb5daa180e484a13409adc949ac95",
+      "hash_time_ms": 0.8,
+      "file_size_bytes": 121339,
+      "duration_sec": 30.014,
+      "source_bitrate_kbps": 32.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -70.0,
+        "loudness_range_lu": 0.0,
+        "true_peak_dbtp": -88.4
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 56.0
+      },
+      "time_domain": {
+        "rms_dbfs": -108.71,
+        "sample_peak_dbfs": -86.79,
+        "crest_factor_db": 21.92,
+        "dynamic_range_p95_p10_db": null,
+        "stereo_correlation": 0.6055,
+        "stereo_width_side_mid_full": 0.4972,
+        "stereo_width_side_mid_hp250": 0.6763
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 45.66,
+        "band_250_3500hz_pct": 6.93,
+        "band_3500_9000hz_pct": 33.66,
+        "band_6000_12000hz_pct": 28.57,
+        "band_12000_20000hz_pct": 6.98,
+        "spectral_centroid_hz": 4204.3,
+        "spectral_rolloff_85_hz": 7968.8,
+        "spectral_flatness_6_12khz": 0.295
+      }
+    },
+    {
+      "file": "cases/acoustic-remix/stems/strings.mp3",
+      "suite": "suite_c_12stem_decomposition",
+      "role": "stem_strings",
+      "sha256": "49ea4725546ed11f0bc400991529784ac7fda51055b6372bf6480ff6eb596fc6",
+      "hash_time_ms": 1.452,
+      "file_size_bytes": 480834,
+      "duration_sec": 30.0,
+      "source_bitrate_kbps": 128.2,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -20.9,
+        "loudness_range_lu": 8.7,
+        "true_peak_dbtp": -8.9
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 6.9
+      },
+      "time_domain": {
+        "rms_dbfs": -28.77,
+        "sample_peak_dbfs": -10.44,
+        "crest_factor_db": 18.33,
+        "dynamic_range_p95_p10_db": 35.95,
+        "stereo_correlation": 0.8763,
+        "stereo_width_side_mid_full": 0.3014,
+        "stereo_width_side_mid_hp250": 0.4218
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 81.22,
+        "band_250_3500hz_pct": 18.77,
+        "band_3500_9000hz_pct": 0.01,
+        "band_6000_12000hz_pct": 0.0,
+        "band_12000_20000hz_pct": 0.0,
+        "spectral_centroid_hz": 170.6,
+        "spectral_rolloff_85_hz": 281.2,
+        "spectral_flatness_6_12khz": 0.8423
+      }
+    },
+    {
+      "file": "cases/acoustic-remix/stems/synth.mp3",
+      "suite": "suite_c_12stem_decomposition",
+      "role": "stem_synth",
+      "sha256": "ac63da38c91746769480990b94e4c9fded03e6a739145676595ac5a21adba8db",
+      "hash_time_ms": 1.679,
+      "file_size_bytes": 120830,
+      "duration_sec": 30.014,
+      "source_bitrate_kbps": 32.2,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -70.0,
+        "loudness_range_lu": 0.0,
+        "true_peak_dbtp": -101.8
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 56.0
+      },
+      "time_domain": {
+        "rms_dbfs": -120.43,
+        "sample_peak_dbfs": -90.31,
+        "crest_factor_db": 30.12,
+        "dynamic_range_p95_p10_db": null,
+        "stereo_correlation": 0.085,
+        "stereo_width_side_mid_full": 0.9247,
+        "stereo_width_side_mid_hp250": 0.9764
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 82.19,
+        "band_250_3500hz_pct": 4.41,
+        "band_3500_9000hz_pct": 8.87,
+        "band_6000_12000hz_pct": 7.61,
+        "band_12000_20000hz_pct": 3.35,
+        "spectral_centroid_hz": 1277.7,
+        "spectral_rolloff_85_hz": 609.4,
+        "spectral_flatness_6_12khz": 0.0468
+      }
+    },
+    {
+      "file": "cases/acoustic-remix/stems/fx.mp3",
+      "suite": "suite_c_12stem_decomposition",
+      "role": "stem_fx",
+      "sha256": "2843f7850987d7a801ad4b3a1030bb8d1dc4dcdfd73b3111afd2f33455c978c7",
+      "hash_time_ms": 1.251,
+      "file_size_bytes": 480829,
+      "duration_sec": 30.0,
+      "source_bitrate_kbps": 128.2,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -41.2,
+        "loudness_range_lu": 10.9,
+        "true_peak_dbtp": -22.0
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 27.2
+      },
+      "time_domain": {
+        "rms_dbfs": -56.54,
+        "sample_peak_dbfs": -26.19,
+        "crest_factor_db": 30.35,
+        "dynamic_range_p95_p10_db": 14.72,
+        "stereo_correlation": -0.0971,
+        "stereo_width_side_mid_full": 1.1019,
+        "stereo_width_side_mid_hp250": 1.1013
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 0.29,
+        "band_250_3500hz_pct": 73.71,
+        "band_3500_9000hz_pct": 18.56,
+        "band_6000_12000hz_pct": 11.03,
+        "band_12000_20000hz_pct": 2.49,
+        "spectral_centroid_hz": 3267.8,
+        "spectral_rolloff_85_hz": 5085.9,
+        "spectral_flatness_6_12khz": 0.9589
+      }
+    },
+    {
+      "file": "cases/acoustic-remix/stems/brass.mp3",
+      "suite": "suite_c_12stem_decomposition",
+      "role": "stem_brass",
+      "sha256": "df38ecf4166943d650e17d0638e988691df0430a3ce89f45edaa76a42e8a3dcd",
+      "hash_time_ms": 0.773,
+      "file_size_bytes": 120830,
+      "duration_sec": 30.014,
+      "source_bitrate_kbps": 32.2,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -70.0,
+        "loudness_range_lu": 0.0,
+        "true_peak_dbtp": -106.0
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 56.0
+      },
+      "time_domain": {
+        "rms_dbfs": -121.27,
+        "sample_peak_dbfs": -90.31,
+        "crest_factor_db": 30.96,
+        "dynamic_range_p95_p10_db": null,
+        "stereo_correlation": 0.0046,
+        "stereo_width_side_mid_full": 0.9961,
+        "stereo_width_side_mid_hp250": 1.0455
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 92.97,
+        "band_250_3500hz_pct": 6.54,
+        "band_3500_9000hz_pct": 0.32,
+        "band_6000_12000hz_pct": 0.18,
+        "band_12000_20000hz_pct": 0.08,
+        "spectral_centroid_hz": 128.4,
+        "spectral_rolloff_85_hz": 70.3,
+        "spectral_flatness_6_12khz": 0.7102
+      }
+    },
+    {
+      "file": "cases/acoustic-remix/stems/woodwinds.mp3",
+      "suite": "suite_c_12stem_decomposition",
+      "role": "stem_woodwinds",
+      "sha256": "919ce25a4f5435836892a5f706569727741bd3e1b748cc6526ed4422e91138d6",
+      "hash_time_ms": 0.655,
+      "file_size_bytes": 120834,
+      "duration_sec": 30.014,
+      "source_bitrate_kbps": 32.2,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -70.0,
+        "loudness_range_lu": 0.0,
+        "true_peak_dbtp": -103.7
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 56.0
+      },
+      "time_domain": {
+        "rms_dbfs": -121.29,
+        "sample_peak_dbfs": -96.33,
+        "crest_factor_db": 24.96,
+        "dynamic_range_p95_p10_db": null,
+        "stereo_correlation": 0.0,
+        "stereo_width_side_mid_full": 1.0,
+        "stereo_width_side_mid_hp250": 0.9996
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 92.92,
+        "band_250_3500hz_pct": 6.54,
+        "band_3500_9000hz_pct": 0.34,
+        "band_6000_12000hz_pct": 0.2,
+        "band_12000_20000hz_pct": 0.1,
+        "spectral_centroid_hz": 136.1,
+        "spectral_rolloff_85_hz": 93.8,
+        "spectral_flatness_6_12khz": 0.7092
+      }
+    },
+    {
+      "file": "cases/answer-for-me/original.mp3",
+      "suite": "suite_d_6stem_decomposition",
+      "role": "full_original",
+      "sha256": "4c85be599aa038d91d9fe2d57abcf9cc7e9a5d215f6ab7f36775e33e7f9f421d",
+      "hash_time_ms": 5.197,
+      "file_size_bytes": 480813,
+      "duration_sec": 30.0,
+      "source_bitrate_kbps": 128.2,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -24.0,
+        "loudness_range_lu": 8.7,
+        "true_peak_dbtp": -6.5
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 10.0
+      },
+      "time_domain": {
+        "rms_dbfs": -27.06,
+        "sample_peak_dbfs": -7.27,
+        "crest_factor_db": 19.79,
+        "dynamic_range_p95_p10_db": 11.99,
+        "stereo_correlation": 0.9509,
+        "stereo_width_side_mid_full": 0.164,
+        "stereo_width_side_mid_hp250": 0.1358
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 22.87,
+        "band_250_3500hz_pct": 72.82,
+        "band_3500_9000hz_pct": 2.31,
+        "band_6000_12000hz_pct": 1.91,
+        "band_12000_20000hz_pct": 0.66,
+        "spectral_centroid_hz": 893.3,
+        "spectral_rolloff_85_hz": 1125.0,
+        "spectral_flatness_6_12khz": 0.8645
+      }
+    },
+    {
+      "file": "cases/answer-for-me/stems/vocals.mp3",
+      "suite": "suite_d_6stem_decomposition",
+      "role": "stem_vocals",
+      "sha256": "9eb0bcf8bbb645befbdb3e7060e891045d172ce3bd777b6a31f9afc9273cb176",
+      "hash_time_ms": 2.306,
+      "file_size_bytes": 480813,
+      "duration_sec": 30.0,
+      "source_bitrate_kbps": 128.2,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -12.0,
+        "loudness_range_lu": 6.7,
+        "true_peak_dbtp": 0.5
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -2.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "clipping_risk",
+        "overall_status": "clipping_risk",
+        "recommended_gain_db": -2.0
+      },
+      "time_domain": {
+        "rms_dbfs": -19.93,
+        "sample_peak_dbfs": -0.23,
+        "crest_factor_db": 19.7,
+        "dynamic_range_p95_p10_db": 39.16,
+        "stereo_correlation": 0.9834,
+        "stereo_width_side_mid_full": 0.0958,
+        "stereo_width_side_mid_hp250": 0.0938
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 6.7,
+        "band_250_3500hz_pct": 83.83,
+        "band_3500_9000hz_pct": 4.49,
+        "band_6000_12000hz_pct": 4.84,
+        "band_12000_20000hz_pct": 1.51,
+        "spectral_centroid_hz": 1254.3,
+        "spectral_rolloff_85_hz": 937.5,
+        "spectral_flatness_6_12khz": 0.8519
+      }
+    },
+    {
+      "file": "cases/answer-for-me/stems/drums.mp3",
+      "suite": "suite_d_6stem_decomposition",
+      "role": "stem_drums",
+      "sha256": "c4ca6b60e04cb9643d8ed19a948d7e9c2a13063ae7ad1595a2b096fab80c5527",
+      "hash_time_ms": 9.841,
+      "file_size_bytes": 480813,
+      "duration_sec": 30.0,
+      "source_bitrate_kbps": 128.2,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -20.7,
+        "loudness_range_lu": 8.8,
+        "true_peak_dbtp": -0.1
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "clipping_risk",
+        "overall_status": "clipping_risk",
+        "recommended_gain_db": 6.7
+      },
+      "time_domain": {
+        "rms_dbfs": -15.81,
+        "sample_peak_dbfs": -0.38,
+        "crest_factor_db": 15.43,
+        "dynamic_range_p95_p10_db": 16.53,
+        "stereo_correlation": 0.9899,
+        "stereo_width_side_mid_full": 0.0717,
+        "stereo_width_side_mid_hp250": 0.2034
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 74.47,
+        "band_250_3500hz_pct": 22.68,
+        "band_3500_9000hz_pct": 2.46,
+        "band_6000_12000hz_pct": 0.94,
+        "band_12000_20000hz_pct": 0.14,
+        "spectral_centroid_hz": 427.5,
+        "spectral_rolloff_85_hz": 1031.2,
+        "spectral_flatness_6_12khz": 0.814
+      }
+    },
+    {
+      "file": "cases/answer-for-me/stems/bass.mp3",
+      "suite": "suite_d_6stem_decomposition",
+      "role": "stem_bass",
+      "sha256": "1da60eb157ff67d0a97543fc8d2ea3917e18e6db06225594343859d073c6a8ee",
+      "hash_time_ms": 5.206,
+      "file_size_bytes": 480813,
+      "duration_sec": 30.0,
+      "source_bitrate_kbps": 128.2,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -33.0,
+        "loudness_range_lu": 2.8,
+        "true_peak_dbtp": -1.0
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 19.0
+      },
+      "time_domain": {
+        "rms_dbfs": -27.4,
+        "sample_peak_dbfs": -1.75,
+        "crest_factor_db": 25.65,
+        "dynamic_range_p95_p10_db": 0.39,
+        "stereo_correlation": 0.962,
+        "stereo_width_side_mid_full": 0.1409,
+        "stereo_width_side_mid_hp250": 0.2301
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 87.34,
+        "band_250_3500hz_pct": 12.28,
+        "band_3500_9000hz_pct": 0.21,
+        "band_6000_12000hz_pct": 0.2,
+        "band_12000_20000hz_pct": 0.07,
+        "spectral_centroid_hz": 216.7,
+        "spectral_rolloff_85_hz": 234.4,
+        "spectral_flatness_6_12khz": 0.987
+      }
+    },
+    {
+      "file": "cases/answer-for-me/stems/guitar.mp3",
+      "suite": "suite_d_6stem_decomposition",
+      "role": "stem_guitar",
+      "sha256": "1e92d53d2768d9e819ef503c55afb962858b0f29c7527e2fea47ace4a792f1ad",
+      "hash_time_ms": 1.08,
+      "file_size_bytes": 480813,
+      "duration_sec": 30.0,
+      "source_bitrate_kbps": 128.2,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -11.4,
+        "loudness_range_lu": 4.5,
+        "true_peak_dbtp": -0.3
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -2.0,
+        "loudness_status": "too_loud",
+        "true_peak_status": "clipping_risk",
+        "overall_status": "clipping_risk",
+        "recommended_gain_db": -2.6
+      },
+      "time_domain": {
+        "rms_dbfs": -15.2,
+        "sample_peak_dbfs": -0.9,
+        "crest_factor_db": 14.31,
+        "dynamic_range_p95_p10_db": 40.78,
+        "stereo_correlation": 0.8237,
+        "stereo_width_side_mid_full": 0.3254,
+        "stereo_width_side_mid_hp250": 0.2319
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 69.57,
+        "band_250_3500hz_pct": 29.89,
+        "band_3500_9000hz_pct": 0.54,
+        "band_6000_12000hz_pct": 0.03,
+        "band_12000_20000hz_pct": 0.0,
+        "spectral_centroid_hz": 367.0,
+        "spectral_rolloff_85_hz": 515.6,
+        "spectral_flatness_6_12khz": 0.5571
+      }
+    },
+    {
+      "file": "cases/answer-for-me/stems/piano.mp3",
+      "suite": "suite_d_6stem_decomposition",
+      "role": "stem_piano",
+      "sha256": "4c8d74e4a21aab2b66ae6d36126a866e05b70a6af7fad67eed9090c1af802339",
+      "hash_time_ms": 0.951,
+      "file_size_bytes": 480813,
+      "duration_sec": 30.0,
+      "source_bitrate_kbps": 128.2,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -12.5,
+        "loudness_range_lu": 9.6,
+        "true_peak_dbtp": -0.6
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -2.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "clipping_risk",
+        "overall_status": "clipping_risk",
+        "recommended_gain_db": -1.5
+      },
+      "time_domain": {
+        "rms_dbfs": -23.02,
+        "sample_peak_dbfs": -0.85,
+        "crest_factor_db": 22.17,
+        "dynamic_range_p95_p10_db": 25.72,
+        "stereo_correlation": 0.8397,
+        "stereo_width_side_mid_full": 0.3319,
+        "stereo_width_side_mid_hp250": 0.3363
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 2.94,
+        "band_250_3500hz_pct": 97.02,
+        "band_3500_9000hz_pct": 0.03,
+        "band_6000_12000hz_pct": 0.01,
+        "band_12000_20000hz_pct": 0.0,
+        "spectral_centroid_hz": 755.4,
+        "spectral_rolloff_85_hz": 773.4,
+        "spectral_flatness_6_12khz": 0.8374
+      }
+    },
+    {
+      "file": "cases/answer-for-me/stems/other.mp3",
+      "suite": "suite_d_6stem_decomposition",
+      "role": "stem_other",
+      "sha256": "c199370eb0d8a5953bf11fdc99926af5d544433acddb7518cc748ac73d3a1523",
+      "hash_time_ms": 1.734,
+      "file_size_bytes": 480813,
+      "duration_sec": 30.0,
+      "source_bitrate_kbps": 128.2,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -7.0,
+        "loudness_range_lu": 10.0,
+        "true_peak_dbtp": -0.1
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -2.0,
+        "loudness_status": "too_loud",
+        "true_peak_status": "clipping_risk",
+        "overall_status": "clipping_risk",
+        "recommended_gain_db": -7.0
+      },
+      "time_domain": {
+        "rms_dbfs": -16.42,
+        "sample_peak_dbfs": -0.4,
+        "crest_factor_db": 16.02,
+        "dynamic_range_p95_p10_db": 22.34,
+        "stereo_correlation": 0.9429,
+        "stereo_width_side_mid_full": 0.1835,
+        "stereo_width_side_mid_hp250": 0.1855
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 0.89,
+        "band_250_3500hz_pct": 99.0,
+        "band_3500_9000hz_pct": 0.09,
+        "band_6000_12000hz_pct": 0.05,
+        "band_12000_20000hz_pct": 0.0,
+        "spectral_centroid_hz": 1040.2,
+        "spectral_rolloff_85_hz": 1570.3,
+        "spectral_flatness_6_12khz": 0.6704
+      }
+    },
+    {
+      "file": "add-vocals-citypop-before.mp3",
+      "suite": "suite_e_transformations",
+      "role": "add_vocals_before",
+      "sha256": "59733478670343d63f5c5b126a80baea1bbcf89e993c50ae886322545c130626",
+      "hash_time_ms": 2.078,
+      "file_size_bytes": 344338,
+      "duration_sec": 17.143,
+      "source_bitrate_kbps": 160.7,
+      "codec": "mp3",
+      "source_sample_rate_hz": 44100,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -15.1,
+        "loudness_range_lu": 1.2,
+        "true_peak_dbtp": -0.4
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "clipping_risk",
+        "overall_status": "clipping_risk",
+        "recommended_gain_db": 1.1
+      },
+      "time_domain": {
+        "rms_dbfs": -17.37,
+        "sample_peak_dbfs": -0.57,
+        "crest_factor_db": 16.8,
+        "dynamic_range_p95_p10_db": 7.5,
+        "stereo_correlation": 0.6669,
+        "stereo_width_side_mid_full": 0.447,
+        "stereo_width_side_mid_hp250": 0.8096
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 401,
+        "band_20_250hz_pct": 79.24,
+        "band_250_3500hz_pct": 19.98,
+        "band_3500_9000hz_pct": 0.3,
+        "band_6000_12000hz_pct": 0.34,
+        "band_12000_20000hz_pct": 0.31,
+        "spectral_centroid_hz": 247.7,
+        "spectral_rolloff_85_hz": 304.7,
+        "spectral_flatness_6_12khz": 0.9776
+      }
+    },
+    {
+      "file": "add-vocals-citypop-after.mp3",
+      "suite": "suite_e_transformations",
+      "role": "add_vocals_after",
+      "sha256": "21907c7f4917e79c45b6e6746c4870b39bf49d0a932640a42690015483885fb2",
+      "hash_time_ms": 0.905,
+      "file_size_bytes": 377805,
+      "duration_sec": 18.829,
+      "source_bitrate_kbps": 160.5,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -14.4,
+        "loudness_range_lu": 1.0,
+        "true_peak_dbtp": -1.6
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "optimal",
+        "overall_status": "optimal",
+        "recommended_gain_db": 0.4
+      },
+      "time_domain": {
+        "rms_dbfs": -16.85,
+        "sample_peak_dbfs": -1.68,
+        "crest_factor_db": 15.17,
+        "dynamic_range_p95_p10_db": 5.39,
+        "stereo_correlation": 0.9069,
+        "stereo_width_side_mid_full": 0.2218,
+        "stereo_width_side_mid_hp250": 0.2703
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 441,
+        "band_20_250hz_pct": 55.81,
+        "band_250_3500hz_pct": 41.15,
+        "band_3500_9000hz_pct": 1.97,
+        "band_6000_12000hz_pct": 1.61,
+        "band_12000_20000hz_pct": 0.27,
+        "spectral_centroid_hz": 479.4,
+        "spectral_rolloff_85_hz": 328.1,
+        "spectral_flatness_6_12khz": 0.9577
+      }
+    },
+    {
+      "file": "remix-vocal-rock-before.mp3",
+      "suite": "suite_e_transformations",
+      "role": "remix_rock_before",
+      "sha256": "e8c5881226daf202e6f9e72a5542068f54baf187ceee74f902e8eba2c172649e",
+      "hash_time_ms": 2.811,
+      "file_size_bytes": 545325,
+      "duration_sec": 27.2,
+      "source_bitrate_kbps": 160.4,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -14.5,
+        "loudness_range_lu": 2.0,
+        "true_peak_dbtp": -4.2
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "optimal",
+        "overall_status": "optimal",
+        "recommended_gain_db": 0.5
+      },
+      "time_domain": {
+        "rms_dbfs": -17.5,
+        "sample_peak_dbfs": -5.28,
+        "crest_factor_db": 12.22,
+        "dynamic_range_p95_p10_db": 2.96,
+        "stereo_correlation": 0.7606,
+        "stereo_width_side_mid_full": 0.3689,
+        "stereo_width_side_mid_hp250": 0.3675
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 637,
+        "band_20_250hz_pct": 66.41,
+        "band_250_3500hz_pct": 28.32,
+        "band_3500_9000hz_pct": 4.28,
+        "band_6000_12000hz_pct": 1.62,
+        "band_12000_20000hz_pct": 0.36,
+        "spectral_centroid_hz": 716.5,
+        "spectral_rolloff_85_hz": 1054.7,
+        "spectral_flatness_6_12khz": 0.9451
+      }
+    },
+    {
+      "file": "remix-vocal-acoustic-after.mp3",
+      "suite": "suite_e_transformations",
+      "role": "remix_acoustic_after",
+      "sha256": "a966d6b94ac8973e15f6f8f34a8e2d3713e3131f1c06949bf5832b480f92c167",
+      "hash_time_ms": 1.106,
+      "file_size_bytes": 601005,
+      "duration_sec": 30.0,
+      "source_bitrate_kbps": 160.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -13.1,
+        "loudness_range_lu": 6.6,
+        "true_peak_dbtp": -0.5
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -2.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "clipping_risk",
+        "overall_status": "clipping_risk",
+        "recommended_gain_db": -0.9
+      },
+      "time_domain": {
+        "rms_dbfs": -16.21,
+        "sample_peak_dbfs": -0.91,
+        "crest_factor_db": 15.3,
+        "dynamic_range_p95_p10_db": 12.59,
+        "stereo_correlation": 0.8765,
+        "stereo_width_side_mid_full": 0.2565,
+        "stereo_width_side_mid_hp250": 0.2654
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 34.43,
+        "band_250_3500hz_pct": 62.79,
+        "band_3500_9000hz_pct": 1.98,
+        "band_6000_12000hz_pct": 1.29,
+        "band_12000_20000hz_pct": 0.13,
+        "spectral_centroid_hz": 634.6,
+        "spectral_rolloff_85_hz": 843.8,
+        "spectral_flatness_6_12khz": 0.932
+      }
+    },
+    {
+      "file": "remix-piano-melody-before.mp3",
+      "suite": "suite_e_transformations",
+      "role": "remix_piano_before",
+      "sha256": "b7bb8d89c26ac0ef543e6060cff2a6c54044b8013ca50b957bd75f6fd76d95c4",
+      "hash_time_ms": 1.052,
+      "file_size_bytes": 442559,
+      "duration_sec": 22.07,
+      "source_bitrate_kbps": 160.4,
+      "codec": "mp3",
+      "source_sample_rate_hz": 44100,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -14.7,
+        "loudness_range_lu": 1.2,
+        "true_peak_dbtp": -3.6
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "optimal",
+        "overall_status": "optimal",
+        "recommended_gain_db": 0.7
+      },
+      "time_domain": {
+        "rms_dbfs": -17.35,
+        "sample_peak_dbfs": -3.7,
+        "crest_factor_db": 13.64,
+        "dynamic_range_p95_p10_db": 5.05,
+        "stereo_correlation": 0.9985,
+        "stereo_width_side_mid_full": 0.0289,
+        "stereo_width_side_mid_hp250": 0.0293
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 517,
+        "band_20_250hz_pct": 25.39,
+        "band_250_3500hz_pct": 74.58,
+        "band_3500_9000hz_pct": 0.03,
+        "band_6000_12000hz_pct": 0.0,
+        "band_12000_20000hz_pct": 0.0,
+        "spectral_centroid_hz": 557.6,
+        "spectral_rolloff_85_hz": 867.2,
+        "spectral_flatness_6_12khz": 0.0006
+      }
+    },
+    {
+      "file": "remix-cinematic-after.mp3",
+      "suite": "suite_e_transformations",
+      "role": "remix_cinematic_after",
+      "sha256": "e07d26e23661535724b571f22528d19ecaf9bb6115266be96b0881bfdf354b8e",
+      "hash_time_ms": 3.035,
+      "file_size_bytes": 521325,
+      "duration_sec": 26.0,
+      "source_bitrate_kbps": 160.4,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -17.5,
+        "loudness_range_lu": 9.4,
+        "true_peak_dbtp": -1.7
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 3.5
+      },
+      "time_domain": {
+        "rms_dbfs": -21.81,
+        "sample_peak_dbfs": -2.05,
+        "crest_factor_db": 19.76,
+        "dynamic_range_p95_p10_db": 12.26,
+        "stereo_correlation": 0.4088,
+        "stereo_width_side_mid_full": 0.6478,
+        "stereo_width_side_mid_hp250": 0.7032
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 609,
+        "band_20_250hz_pct": 35.01,
+        "band_250_3500hz_pct": 63.23,
+        "band_3500_9000hz_pct": 1.57,
+        "band_6000_12000hz_pct": 0.39,
+        "band_12000_20000hz_pct": 0.06,
+        "spectral_centroid_hz": 646.4,
+        "spectral_rolloff_85_hz": 1101.6,
+        "spectral_flatness_6_12khz": 0.8653
+      }
+    },
+    {
+      "file": "key-bpm-demo.mp3",
+      "suite": "suite_e_transformations",
+      "role": "key_bpm_before",
+      "sha256": "01b11773e66578d065bbc19e62784c7b8438a77ff8a64eb87d0e24d8a9359dd7",
+      "hash_time_ms": 2.267,
+      "file_size_bytes": 480964,
+      "duration_sec": 30.0,
+      "source_bitrate_kbps": 128.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -13.4,
+        "loudness_range_lu": 0.9,
+        "true_peak_dbtp": -1.3
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -2.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "clipping_risk",
+        "overall_status": "clipping_risk",
+        "recommended_gain_db": -0.6
+      },
+      "time_domain": {
+        "rms_dbfs": -15.05,
+        "sample_peak_dbfs": -1.74,
+        "crest_factor_db": 13.31,
+        "dynamic_range_p95_p10_db": 3.01,
+        "stereo_correlation": 0.9603,
+        "stereo_width_side_mid_full": 0.1438,
+        "stereo_width_side_mid_hp250": 0.1794
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 703,
+        "band_20_250hz_pct": 78.85,
+        "band_250_3500hz_pct": 20.85,
+        "band_3500_9000hz_pct": 0.15,
+        "band_6000_12000hz_pct": 0.14,
+        "band_12000_20000hz_pct": 0.08,
+        "spectral_centroid_hz": 219.5,
+        "spectral_rolloff_85_hz": 328.1,
+        "spectral_flatness_6_12khz": 0.99
+      }
+    },
+    {
+      "file": "key-bpm-demo-changed.mp3",
+      "suite": "suite_e_transformations",
+      "role": "key_bpm_after",
+      "sha256": "21ceed2972cdf9ee2311d67a3cddda92588ae1d4f9be1d859071e8543cdef978",
+      "hash_time_ms": 1.287,
+      "file_size_bytes": 528603,
+      "duration_sec": 32.961,
+      "source_bitrate_kbps": 128.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -13.6,
+        "loudness_range_lu": 1.0,
+        "true_peak_dbtp": -1.2
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -2.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "clipping_risk",
+        "overall_status": "clipping_risk",
+        "recommended_gain_db": -0.4
+      },
+      "time_domain": {
+        "rms_dbfs": -15.03,
+        "sample_peak_dbfs": -1.48,
+        "crest_factor_db": 13.55,
+        "dynamic_range_p95_p10_db": 4.08,
+        "stereo_correlation": 0.9609,
+        "stereo_width_side_mid_full": 0.1427,
+        "stereo_width_side_mid_hp250": 0.1801
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 772,
+        "band_20_250hz_pct": 81.31,
+        "band_250_3500hz_pct": 18.38,
+        "band_3500_9000hz_pct": 0.15,
+        "band_6000_12000hz_pct": 0.14,
+        "band_12000_20000hz_pct": 0.09,
+        "spectral_centroid_hz": 200.1,
+        "spectral_rolloff_85_hz": 281.2,
+        "spectral_flatness_6_12khz": 0.9912
+      }
+    },
+    {
+      "file": "extend-before.mp3",
+      "suite": "suite_e_transformations",
+      "role": "extend_before",
+      "sha256": "2fa1c81ea9f33605515eefe58db10a3732f91ae1e6190d32bd3b82ba15fcc6e7",
+      "hash_time_ms": 3.87,
+      "file_size_bytes": 301498,
+      "duration_sec": 15.0,
+      "source_bitrate_kbps": 160.8,
+      "codec": "mp3",
+      "source_sample_rate_hz": 44100,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -16.0,
+        "loudness_range_lu": 1.0,
+        "true_peak_dbtp": -4.3
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "optimal",
+        "overall_status": "optimal",
+        "recommended_gain_db": 2.0
+      },
+      "time_domain": {
+        "rms_dbfs": -20.48,
+        "sample_peak_dbfs": -5.76,
+        "crest_factor_db": 14.72,
+        "dynamic_range_p95_p10_db": 7.15,
+        "stereo_correlation": 0.2821,
+        "stereo_width_side_mid_full": 0.7607,
+        "stereo_width_side_mid_hp250": 0.7485
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 351,
+        "band_20_250hz_pct": 11.09,
+        "band_250_3500hz_pct": 88.89,
+        "band_3500_9000hz_pct": 0.03,
+        "band_6000_12000hz_pct": 0.01,
+        "band_12000_20000hz_pct": 0.0,
+        "spectral_centroid_hz": 391.0,
+        "spectral_rolloff_85_hz": 492.2,
+        "spectral_flatness_6_12khz": 0.0538
+      }
+    },
+    {
+      "file": "extend-after.mp3",
+      "suite": "suite_e_transformations",
+      "role": "extend_after",
+      "sha256": "7257d705ec9d7e02c0baac74c200607300d410b6135aa1ff7cc0f01b6c677d74",
+      "hash_time_ms": 4.951,
+      "file_size_bytes": 761253,
+      "duration_sec": 38.0,
+      "source_bitrate_kbps": 160.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 44100,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -15.1,
+        "loudness_range_lu": 2.2,
+        "true_peak_dbtp": -2.4
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "optimal",
+        "overall_status": "optimal",
+        "recommended_gain_db": 1.1
+      },
+      "time_domain": {
+        "rms_dbfs": -19.24,
+        "sample_peak_dbfs": -5.41,
+        "crest_factor_db": 13.83,
+        "dynamic_range_p95_p10_db": 6.49,
+        "stereo_correlation": 0.3602,
+        "stereo_width_side_mid_full": 0.6993,
+        "stereo_width_side_mid_hp250": 0.676
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 890,
+        "band_20_250hz_pct": 11.65,
+        "band_250_3500hz_pct": 88.29,
+        "band_3500_9000hz_pct": 0.05,
+        "band_6000_12000hz_pct": 0.01,
+        "band_12000_20000hz_pct": 0.0,
+        "spectral_centroid_hz": 476.0,
+        "spectral_rolloff_85_hz": 726.6,
+        "spectral_flatness_6_12khz": 0.4563
+      }
+    },
+    {
+      "file": "midi/original.mp3",
+      "suite": "suite_e_transformations",
+      "role": "midi_groove_original",
+      "sha256": "f66a04da46560d58b66d33464e8326bcb9cdff8c2af200fbe67a4a114efa940b",
+      "hash_time_ms": 0.993,
+      "file_size_bytes": 481536,
+      "duration_sec": 20.0,
+      "source_bitrate_kbps": 192.6,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -14.2,
+        "loudness_range_lu": 1.1,
+        "true_peak_dbtp": -2.0
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "optimal",
+        "overall_status": "optimal",
+        "recommended_gain_db": 0.2
+      },
+      "time_domain": {
+        "rms_dbfs": -16.5,
+        "sample_peak_dbfs": -2.05,
+        "crest_factor_db": 14.45,
+        "dynamic_range_p95_p10_db": 5.75,
+        "stereo_correlation": 1.0,
+        "stereo_width_side_mid_full": 0.0014,
+        "stereo_width_side_mid_hp250": 0.0019
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 468,
+        "band_20_250hz_pct": 57.55,
+        "band_250_3500hz_pct": 42.42,
+        "band_3500_9000hz_pct": 0.04,
+        "band_6000_12000hz_pct": 0.01,
+        "band_12000_20000hz_pct": 0.0,
+        "spectral_centroid_hz": 435.0,
+        "spectral_rolloff_85_hz": 1031.2,
+        "spectral_flatness_6_12khz": 0.6496
+      }
+    },
+    {
+      "file": "midi/midi_preview.mp3",
+      "suite": "suite_e_transformations",
+      "role": "midi_groove_resynthesis",
+      "sha256": "3cb97c2d783b8d37ed9c1651ab4c684e740c615ba730820848eb8a6226223807",
+      "hash_time_ms": 1.039,
+      "file_size_bytes": 481536,
+      "duration_sec": 20.0,
+      "source_bitrate_kbps": 192.6,
+      "codec": "mp3",
+      "source_sample_rate_hz": 48000,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -14.2,
+        "loudness_range_lu": 0.8,
+        "true_peak_dbtp": -2.2
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "optimal",
+        "overall_status": "optimal",
+        "recommended_gain_db": 0.2
+      },
+      "time_domain": {
+        "rms_dbfs": -16.66,
+        "sample_peak_dbfs": -2.74,
+        "crest_factor_db": 13.92,
+        "dynamic_range_p95_p10_db": 8.31,
+        "stereo_correlation": 0.9835,
+        "stereo_width_side_mid_full": 0.1033,
+        "stereo_width_side_mid_hp250": 0.0867
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 468,
+        "band_20_250hz_pct": 68.02,
+        "band_250_3500hz_pct": 31.77,
+        "band_3500_9000hz_pct": 0.21,
+        "band_6000_12000hz_pct": 0.03,
+        "band_12000_20000hz_pct": 0.0,
+        "spectral_centroid_hz": 458.8,
+        "spectral_rolloff_85_hz": 960.9,
+        "spectral_flatness_6_12khz": 0.2654
+      }
+    },
+    {
+      "file": "showcase-uplifting.mp3",
+      "suite": "suite_f_ai_baseline_genres",
+      "role": "genre_uplifting",
+      "sha256": "22547ebdb18a6468810f8c0a1e399f5505d9fcc87d82e8fe07959dbedf230937",
+      "hash_time_ms": 0.945,
+      "file_size_bytes": 561155,
+      "duration_sec": 28.0,
+      "source_bitrate_kbps": 160.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 44100,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -14.2,
+        "loudness_range_lu": 1.4,
+        "true_peak_dbtp": -0.5
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "clipping_risk",
+        "overall_status": "clipping_risk",
+        "recommended_gain_db": 0.2
+      },
+      "time_domain": {
+        "rms_dbfs": -18.38,
+        "sample_peak_dbfs": -1.19,
+        "crest_factor_db": 17.19,
+        "dynamic_range_p95_p10_db": 5.88,
+        "stereo_correlation": 0.394,
+        "stereo_width_side_mid_full": 0.6707,
+        "stereo_width_side_mid_hp250": 0.6469
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 656,
+        "band_20_250hz_pct": 13.67,
+        "band_250_3500hz_pct": 86.18,
+        "band_3500_9000hz_pct": 0.14,
+        "band_6000_12000hz_pct": 0.04,
+        "band_12000_20000hz_pct": 0.0,
+        "spectral_centroid_hz": 540.7,
+        "spectral_rolloff_85_hz": 773.4,
+        "spectral_flatness_6_12khz": 0.6721
+      }
+    },
+    {
+      "file": "showcase-lofi.mp3",
+      "suite": "suite_f_ai_baseline_genres",
+      "role": "genre_lofi",
+      "sha256": "250fa4f836af5031b6c09e252b06eb04350a2083b96ea7f63b4f1cf5c489ab25",
+      "hash_time_ms": 1.065,
+      "file_size_bytes": 561155,
+      "duration_sec": 28.0,
+      "source_bitrate_kbps": 160.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 44100,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -25.4,
+        "loudness_range_lu": 7.3,
+        "true_peak_dbtp": -11.8
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "optimal",
+        "overall_status": "too_quiet",
+        "recommended_gain_db": 11.4
+      },
+      "time_domain": {
+        "rms_dbfs": -30.62,
+        "sample_peak_dbfs": -15.36,
+        "crest_factor_db": 15.26,
+        "dynamic_range_p95_p10_db": 9.54,
+        "stereo_correlation": 0.1304,
+        "stereo_width_side_mid_full": 0.8777,
+        "stereo_width_side_mid_hp250": 0.8493
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 656,
+        "band_20_250hz_pct": 5.27,
+        "band_250_3500hz_pct": 93.6,
+        "band_3500_9000hz_pct": 0.84,
+        "band_6000_12000hz_pct": 0.31,
+        "band_12000_20000hz_pct": 0.14,
+        "spectral_centroid_hz": 630.9,
+        "spectral_rolloff_85_hz": 820.3,
+        "spectral_flatness_6_12khz": 0.8784
+      }
+    },
+    {
+      "file": "showcase-synthwave.mp3",
+      "suite": "suite_f_ai_baseline_genres",
+      "role": "genre_synthwave",
+      "sha256": "c3692cbf953742102a6113d2cd60d4d5040149a853976f5bd54f43beeb9a1a2c",
+      "hash_time_ms": 0.942,
+      "file_size_bytes": 561218,
+      "duration_sec": 28.0,
+      "source_bitrate_kbps": 160.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 44100,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -13.6,
+        "loudness_range_lu": 6.0,
+        "true_peak_dbtp": 0.1
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -2.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "clipping_risk",
+        "overall_status": "clipping_risk",
+        "recommended_gain_db": -0.4
+      },
+      "time_domain": {
+        "rms_dbfs": -16.37,
+        "sample_peak_dbfs": -0.63,
+        "crest_factor_db": 15.74,
+        "dynamic_range_p95_p10_db": 7.65,
+        "stereo_correlation": 0.6899,
+        "stereo_width_side_mid_full": 0.4284,
+        "stereo_width_side_mid_hp250": 0.7174
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 656,
+        "band_20_250hz_pct": 68.69,
+        "band_250_3500hz_pct": 29.02,
+        "band_3500_9000hz_pct": 1.98,
+        "band_6000_12000hz_pct": 0.79,
+        "band_12000_20000hz_pct": 0.09,
+        "spectral_centroid_hz": 455.6,
+        "spectral_rolloff_85_hz": 656.2,
+        "spectral_flatness_6_12khz": 0.8395
+      }
+    },
+    {
+      "file": "showcase-romantic.mp3",
+      "suite": "suite_f_ai_baseline_genres",
+      "role": "genre_romantic",
+      "sha256": "f314cc51ca4f15c9fe2eba785c090c2a34d401af6736ae5d74f5508ac08b6f1a",
+      "hash_time_ms": 1.16,
+      "file_size_bytes": 561155,
+      "duration_sec": 28.0,
+      "source_bitrate_kbps": 160.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 44100,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -15.9,
+        "loudness_range_lu": 3.8,
+        "true_peak_dbtp": -0.4
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "clipping_risk",
+        "overall_status": "clipping_risk",
+        "recommended_gain_db": 1.9
+      },
+      "time_domain": {
+        "rms_dbfs": -19.87,
+        "sample_peak_dbfs": -3.27,
+        "crest_factor_db": 16.6,
+        "dynamic_range_p95_p10_db": 10.25,
+        "stereo_correlation": 0.3543,
+        "stereo_width_side_mid_full": 0.6922,
+        "stereo_width_side_mid_hp250": 0.9481
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 656,
+        "band_20_250hz_pct": 64.67,
+        "band_250_3500hz_pct": 35.0,
+        "band_3500_9000hz_pct": 0.32,
+        "band_6000_12000hz_pct": 0.05,
+        "band_12000_20000hz_pct": 0.0,
+        "spectral_centroid_hz": 338.5,
+        "spectral_rolloff_85_hz": 679.7,
+        "spectral_flatness_6_12khz": 0.4841
+      }
+    },
+    {
+      "file": "showcase-adventure.mp3",
+      "suite": "suite_f_ai_baseline_genres",
+      "role": "genre_adventure",
+      "sha256": "774a04df3e1129f3608de87c8429ac2f2f4eb4209150c0027306cfd3d84c7d70",
+      "hash_time_ms": 2.083,
+      "file_size_bytes": 561155,
+      "duration_sec": 28.0,
+      "source_bitrate_kbps": 160.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 44100,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -13.5,
+        "loudness_range_lu": 1.9,
+        "true_peak_dbtp": -0.2
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -2.0,
+        "loudness_status": "optimal",
+        "true_peak_status": "clipping_risk",
+        "overall_status": "clipping_risk",
+        "recommended_gain_db": -0.5
+      },
+      "time_domain": {
+        "rms_dbfs": -17.55,
+        "sample_peak_dbfs": -1.16,
+        "crest_factor_db": 16.39,
+        "dynamic_range_p95_p10_db": 5.77,
+        "stereo_correlation": 0.2099,
+        "stereo_width_side_mid_full": 0.8094,
+        "stereo_width_side_mid_hp250": 0.8926
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 656,
+        "band_20_250hz_pct": 63.69,
+        "band_250_3500hz_pct": 35.47,
+        "band_3500_9000hz_pct": 0.77,
+        "band_6000_12000hz_pct": 0.23,
+        "band_12000_20000hz_pct": 0.02,
+        "spectral_centroid_hz": 376.3,
+        "spectral_rolloff_85_hz": 585.9,
+        "spectral_flatness_6_12khz": 0.8064
+      }
+    },
+    {
+      "file": "showcase-festive.mp3",
+      "suite": "suite_f_ai_baseline_genres",
+      "role": "genre_festive",
+      "sha256": "6e4bc526e353b9cda8cd501748b896cf31d39a5b3bf5dc26736534a058c747be",
+      "hash_time_ms": 2.007,
+      "file_size_bytes": 561155,
+      "duration_sec": 28.0,
+      "source_bitrate_kbps": 160.3,
+      "codec": "mp3",
+      "source_sample_rate_hz": 44100,
+      "source_channels": 2,
+      "ebur128": {
+        "integrated_lufs": -17.8,
+        "loudness_range_lu": 1.4,
+        "true_peak_dbtp": -0.5
+      },
+      "spotify_target_check": {
+        "target_lufs": -14.0,
+        "recommended_max_true_peak_dbtp": -1.0,
+        "loudness_status": "too_quiet",
+        "true_peak_status": "clipping_risk",
+        "overall_status": "clipping_risk",
+        "recommended_gain_db": 3.8
+      },
+      "time_domain": {
+        "rms_dbfs": -22.14,
+        "sample_peak_dbfs": -1.77,
+        "crest_factor_db": 20.36,
+        "dynamic_range_p95_p10_db": 6.59,
+        "stereo_correlation": 0.5825,
+        "stereo_width_side_mid_full": 0.5137,
+        "stereo_width_side_mid_hp250": 0.8024
+      },
+      "spectral_fft": {
+        "fft_size": 2048,
+        "fft_frames": 656,
+        "band_20_250hz_pct": 73.97,
+        "band_250_3500hz_pct": 14.96,
+        "band_3500_9000hz_pct": 6.38,
+        "band_6000_12000hz_pct": 2.99,
+        "band_12000_20000hz_pct": 3.83,
+        "spectral_centroid_hz": 1251.1,
+        "spectral_rolloff_85_hz": 2367.2,
+        "spectral_flatness_6_12khz": 0.8128
+      }
+    }
+  ]
+}

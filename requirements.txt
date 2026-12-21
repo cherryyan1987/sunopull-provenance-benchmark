@@ -1,0 +1,14 @@
+# SunoPull Research — Reproducible Benchmark Requirements
+#
+# Core benchmark (`benchmark.py`) uses ONLY the Python >= 3.9 standard library
+# (`hashlib`, `math`, `cmath`, `struct`, `wave`, `json`, `subprocess`,
+# `concurrent.futures`, `argparse`, `pathlib`, `datetime`) plus system `ffmpeg`
+# and `ffprobe` (for audio decoding and ITU-R BS.1770-4 / EBU R128 loudness &
+# true-peak measurement).
+#
+# No third-party Python packages are required to reproduce `benchmark_results.json`.
+#
+# Optional external tools for independent offline cryptographic verification of
+# production SunoPull `.ots` and `.tsr` timestamp receipts:
+#   - OpenSSL CLI (`openssl ts -verify ...`) for RFC 3161 X.509 signature check
+#   - opentimestamps-client>=0.7.0  # (`ots upgrade` / `ots verify`)
