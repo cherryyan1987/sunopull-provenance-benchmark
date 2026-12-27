@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, its data, or figures, please cite it as below."
+type: software
+title: "SunoPull Cryptographic Co-Creation Provenance and Spectral Artifact Benchmark (2026)"
+abstract: >-
+  Reproducible code and empirical measurements for cryptographic co-creation
+  provenance (RFC 3161 / OpenTimestamps, zero-upload streaming SHA-256) and
+  spectral artifact / loudness benchmarks across 52 real, copyright-cleared
+  public demo audio files. Code is PolyForm Noncommercial 1.0.0; paper,
+  figures, and benchmark data are CC BY-NC 4.0; commercial use requires prior
+  written permission (support@sunopull.com).
+authors:
+  - family-names: "Yan"
+    given-names: "Cherry"
+    orcid: "https://orcid.org/0009-0009-9104-2751"
+    affiliation: "SunoPull Research"
+  - name: "SunoPull Research"
+    website: "https://sunopull.com"
+keywords:
+  - AI music
+  - provenance
+  - RFC 3161
+  - OpenTimestamps
+  - EBU R128
+  - loudness
+  - spectral artifact
+  - benchmark
+license:
+  - PolyForm-Noncommercial-1.0.0
+  - CC-BY-NC-4.0
+url: "https://sunopull.com/about"
+repository-code: "https://github.com/cherryyan1987/sunopull-provenance-benchmark"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25472052"
+    description: "Zenodo record (v1.0.0)"
+  - type: doi
+    value: "10.5281/zenodo.25472051"
+    description: "Zenodo concept DOI (all versions)"
+  - type: url
+    value: "https://huggingface.co/datasets/cherryyan/sunopull-provenance-benchmark"
+    description: "Hugging Face dataset mirror"
+  - type: doi
+    value: "10.6084/m9.figshare.35471533"
+    description: "Figshare dataset and dual-paper archive"
+  - type: doi
+    value: "10.17632/2nrky3884k.1"
+    description: "Mendeley Data (Elsevier) archive"
+  - type: doi
+    value: "10.5281/zenodo.25550308"
+    description: "Companion USCO copyright provenance working paper"
+preferred-citation:
+  type: report
+  title: "Cryptographic Co-Creation Provenance and Spectral Artifact Benchmarks for Hybrid Human–AI Music (2026)"
+  authors:
+    - name: "SunoPull Research"
+  year: 2026
+  month: 12
+  institution:
+    name: "SunoPull Research"
+  url: "https://doi.org/10.5281/zenodo.25472052"

@@ -1,0 +1,30 @@
+NOTICE
+======
+
+SunoPull Cryptographic Co-Creation Provenance and Spectral Artifact Benchmark (2026)
+Copyright (c) 2026 SunoPull Research
+
+  - Benchmark code and scripts: PolyForm Noncommercial 1.0.0
+    https://polyformproject.org/licenses/noncommercial/1.0.0/
+  - Whitepaper, figures, and benchmark data (benchmark_results.json and
+    accompanying datasets): CC BY-NC 4.0
+    https://creativecommons.org/licenses/by-nc/4.0/
+
+Author / Affiliation: SunoPull Research (https://sunopull.com)
+Research summary: https://sunopull.com/about
+Scholar entity: Cherry Yan — ORCID 0009-0009-9104-2751
+Correspondence / commercial licensing: support@sunopull.com
+
+This product is an engineering benchmark, not legal advice. Attribution
+string for reuse of benchmark data or figures:
+
+  "Source: SunoPull Research (2026), Cryptographic Co-Creation Provenance
+   and Spectral Artifact Benchmark, DOI 10.5281/zenodo.25472052,
+   https://sunopull.com/about"
+
+Commercial use of any component requires prior written permission from
+support@sunopull.com.
+
+v1.1 note: the v1.0.0 archived snapshot remains available under the terms it
+was distributed with; v1.1 applies the notices above to the current main
+branch and all future releases.

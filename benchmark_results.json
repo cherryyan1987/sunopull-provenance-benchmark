@@ -1,4 +1,19 @@
 {
+  "meta": {
+    "source": "SunoPull Research (https://sunopull.com/about)",
+    "license": "CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/)",
+    "codeLicense": "PolyForm Noncommercial 1.0.0 (https://polyformproject.org/licenses/noncommercial/1.0.0/)",
+    "commercialUse": "Written permission required: support@sunopull.com",
+    "doi": "10.5281/zenodo.25472052",
+    "conceptDoi": "10.5281/zenodo.25472051",
+    "relatedDois": [
+      "10.5281/zenodo.25550308",
+      "10.6084/m9.figshare.35471533",
+      "10.17632/2nrky3884k.1"
+    ],
+    "schemaVersion": "2.0",
+    "metaAddedAt": "2026-12-27T10:31:38+00:00"
+  },
   "benchmark_metadata": {
     "title": "SunoPull Research Acoustic, Loudness, and Cryptographic Provenance Benchmark (2026)",
     "author": "SunoPull Research",
