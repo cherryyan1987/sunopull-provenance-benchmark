@@ -96,6 +96,14 @@ ots upgrade timestamp.ots && ots verify timestamp.ots -f "master.wav"
 
 ---
 
+## Related Tools
+
+Browser-based post-production and diagnostic tools maintained by SunoPull Research alongside this benchmark:
+
+- **AI Music Humanizer** ([`https://sunopull.com/ai-music-humanizer`](https://sunopull.com/ai-music-humanizer)) — 12-stem acoustic human–AI co-creation and aligned MIDI workflow for re-instrumenting AI-generated tracks with studio-sampled acoustic parts.
+- **Song Analyzer** ([`https://sunopull.com/song-analyzer`](https://sunopull.com/song-analyzer)) — 4D audio quality and release-readiness diagnostics covering integrated loudness (LUFS), true peak, spectral artifacts, and tempo drift.
+- **Audio Visualizer** ([`https://sunopull.com/audio-visualizer`](https://sunopull.com/audio-visualizer)) — Watermark-free 2D/Pro/3D audio visualizer and Spotify Canvas generator rendered directly from source audio.
+
 ## Legal & Compliance Notice
 
 SunoPull provides cryptographic timestamping, co-creation workflow documentation, and USCO filing draft templates for informational purposes only. Nothing in this repository constitutes legal advice or an official copyright registration, nor guarantees copyright office or streaming-platform approval.
